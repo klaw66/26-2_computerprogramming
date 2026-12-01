@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+pyfixest
+requests
+beautifulsoup4
+lxml
+geopandas
+holidays
