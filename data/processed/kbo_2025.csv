@@ -1,0 +1,805 @@
+﻿date,start_time,away,home,game_id,stadium,note,stadium_box,home_box,away_score,home_score,crowd,end_time,away_innings,home_innings,played,cancelled,home_led,away_led,walkoff,innings,margin,result,home_loss,home_win,one_run_loss,blown_lead_loss,comeback_win,home_losing_streak
+2025-03-22,14:00,한화,KT,20250322HHKT0,수원,,수원,KT,4.0,3.0,18700.0,17:00,0 0 1 0 0 0 2 1 0,1 1 0 0 0 0 0 0 1,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-03-22,14:00,롯데,LG,20250322LTLG0,잠실,,잠실,LG,2.0,12.0,23750.0,17:02,0 0 0 2 0 0 0 0 0,3 0 4 1 1 0 0 3,True,False,True,False,False,9.0,10.0,승,False,True,False,False,False,0.0
+2025-03-22,14:00,NC,KIA,20250322NCHT0,광주,,광주,KIA,2.0,9.0,20500.0,17:06,0 0 0 0 0 2 0 0 0,0 1 0 0 0 0 0 8,True,False,True,True,False,9.0,7.0,승,False,True,False,False,True,0.0
+2025-03-22,14:00,두산,SSG,20250322OBSK0,문학,,문학,SSG,5.0,6.0,23000.0,17:23,0 0 1 3 0 1 0 0 0,0 3 0 0 1 0 0 2,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-03-22,14:00,키움,삼성,20250322WOSS0,대구,,대구,삼성,5.0,13.0,24000.0,16:49,1 1 0 0 0 0 2 1 0,1 4 0 5 3 0 0 0,True,False,True,True,False,9.0,8.0,승,False,True,False,False,True,0.0
+2025-03-23,14:00,한화,KT,20250323HHKT0,수원,,수원,KT,4.0,5.0,18700.0,16:55,0 0 1 1 0 1 0 0 1 0 0,0 0 0 3 1 0 0 0 0 0 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,1.0
+2025-03-23,14:00,롯데,LG,20250323LTLG0,잠실,,잠실,LG,2.0,10.0,23750.0,16:53,0 0 0 0 0 0 0 1 1,2 1 0 0 1 1 0 5,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,0.0
+2025-03-23,14:00,NC,KIA,20250323NCHT0,광주,,광주,KIA,5.0,4.0,20500.0,16:58,0 2 0 2 0 1 0 0 0,0 2 0 0 0 1 0 0 1,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-03-23,14:00,두산,SSG,20250323OBSK0,문학,,문학,SSG,2.0,5.0,23000.0,16:54,0 0 0 1 0 1 0 0 0,0 0 2 0 1 0 2 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-03-23,14:00,키움,삼성,20250323WOSS0,대구,,대구,삼성,7.0,11.0,24000.0,17:30,0 0 2 1 0 0 0 4 0,0 4 1 0 1 2 1 2,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-03-25,18:30,한화,LG,20250325HHLG0,잠실,,잠실,LG,0.0,5.0,23750.0,21:00,0 0 0 0 0 0 0 0 0,0 0 0 0 0 0 1 4,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-03-25,18:30,롯데,SSG,20250325LTSK0,문학,,문학,SSG,3.0,2.0,13860.0,22:03,1 0 0 0 1 0 0 0 0 0 1,0 0 1 0 0 0 0 0 1 0 0,True,False,False,True,False,11.0,-1.0,패,True,False,True,False,False,0.0
+2025-03-25,18:30,NC,삼성,20250325NCSS0,대구,,대구,삼성,5.0,14.0,21024.0,21:45,2 0 0 0 2 0 1 0 0,1 4 0 3 0 5 0 1,True,False,True,True,False,9.0,9.0,승,False,True,False,False,True,0.0
+2025-03-25,18:30,두산,KT,20250325OBKT0,수원,,수원,KT,3.0,8.0,8141.0,21:39,0 0 1 0 2 0 0 0 0,0 3 0 0 5 0 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-03-25,18:30,키움,KIA,20250325WOHT0,광주,,광주,KIA,6.0,11.0,15053.0,21:35,3 0 0 0 1 0 2 0 0,2 1 2 2 1 2 1 0,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,1.0
+2025-03-26,18:30,한화,LG,20250326HHLG0,잠실,,잠실,LG,0.0,4.0,23750.0,21:06,0 0 0 0 0 0 0 0 0,0 0 1 1 0 2 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-03-26,18:30,롯데,SSG,20250326LTSK0,문학,,문학,SSG,1.0,3.0,14855.0,21:03,0 0 0 0 1 0 0 0 0,1 1 0 0 0 0 0 1,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,1.0
+2025-03-26,18:30,NC,삼성,20250326NCSS0,대구,,대구,삼성,8.0,6.0,24000.0,21:29,2 1 1 1 1 2 0 0 0,0 0 0 2 0 2 0 0 2,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-03-26,18:30,두산,KT,20250326OBKT0,수원,,수원,KT,3.0,2.0,9607.0,21:15,1 0 0 0 0 2 0 0 0,0 1 0 0 1 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-03-26,18:30,키움,KIA,20250326WOHT0,광주,,광주,KIA,17.0,10.0,17780.0,22:21,0 4 2 1 4 0 5 1 0,2 2 0 0 2 0 2 1 1,True,False,True,True,False,9.0,-7.0,패,True,False,False,True,False,0.0
+2025-03-27,18:30,한화,LG,20250327HHLG0,잠실,,잠실,LG,1.0,2.0,23750.0,21:02,0 0 0 0 0 0 0 0 1,0 0 0 0 0 0 0 2,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-03-27,18:30,롯데,SSG,20250327LTSK0,문학,,문학,SSG,2.0,5.0,14155.0,21:34,0 0 1 1 0 0 0 0 0,0 0 0 2 0 0 3 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-03-27,18:30,NC,삼성,20250327NCSS0,대구,,대구,삼성,11.0,5.0,20781.0,22:06,2 1 0 1 0 1 1 1 4,2 0 1 1 1 0 0 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,1.0
+2025-03-27,18:30,두산,KT,20250327OBKT0,수원,,수원,KT,3.0,4.0,9024.0,21:29,0 0 0 0 0 0 0 2 1,3 0 0 1 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-03-27,18:30,키움,KIA,20250327WOHT0,광주,,광주,KIA,5.0,3.0,12288.0,21:45,0 0 1 0 1 0 0 0 3,0 0 0 1 0 0 2 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,1.0
+2025-03-28,18:30,KIA,한화,20250328HTHH0,대전,,대전,한화,2.0,7.0,17000.0,21:51,0 0 0 1 0 0 1 0 0,0 0 0 0 0 0 5 2,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,4.0
+2025-03-28,18:30,KT,롯데,20250328KTLT0,사직,,사직,롯데,2.0,0.0,22665.0,21:17,0 0 0 0 1 0 0 0 1,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,2.0
+2025-03-28,18:30,LG,NC,20250328LGNC0,창원,,창원,NC,8.0,4.0,15510.0,21:56,0 1 1 0 0 0 2 1 3,1 0 0 0 0 1 2 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,0.0
+2025-03-28,18:30,SSG,키움,20250328SKWO0,고척,,고척,키움,3.0,9.0,11002.0,21:13,0 0 0 1 0 1 0 1 0,1 2 0 0 2 4 0 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-03-28,18:30,삼성,두산,20250328SSOB0,잠실,,잠실,두산,0.0,2.0,23750.0,20:34,0 0 0 0 0 0 0 0 0,0 0 2 0 0 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,1.0
+2025-03-29,14:00,KIA,한화,20250329HTHH0,대전,,대전,한화,4.0,5.0,17000.0,17:16,3 0 1 0 0 0 0 0 0,0 0 3 0 0 0 0 2,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-03-29,14:00,SSG,키움,20250329SKWO0,고척,,고척,키움,1.0,3.0,13785.0,16:48,1 0 0 0 0 0 0 0 0,0 0 0 1 1 0 0 1,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-03-29,17:00,KT,롯데,20250329KTLT0,사직,,사직,롯데,1.0,3.0,22665.0,19:23,0 0 1 0 0 0 0 0 0,0 1 0 0 2 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,3.0
+2025-03-29,17:00,LG,NC,20250329LGNC0,창원,,창원,NC,14.0,4.0,17943.0,19:56,3 0 0 2 1 3 5 0 0,0 0 1 0 1 2 0 0 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,1.0
+2025-03-29,17:00,삼성,두산,20250329SSOB0,잠실,,잠실,두산,13.0,2.0,23750.0,20:04,0 0 0 0 0 0 8 2 3,0 0 0 2 0 0 0 0 0,True,False,True,True,False,9.0,-11.0,패,True,False,False,True,False,0.0
+2025-03-30,14:00,KIA,한화,20250330HTHH0,대전,,대전,한화,5.0,3.0,17000.0,17:05,0 0 0 1 0 1 3 0 0,0 0 1 1 0 0 1 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-03-30,14:00,KT,롯데,20250330KTLT0,사직,,사직,롯데,4.0,4.0,22665.0,17:44,0 0 0 0 0 0 3 0 0 0 1,0 0 0 1 1 0 0 0 1 0 1,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-03-30,14:00,SSG,키움,20250330SKWO0,고척,,고척,키움,8.0,2.0,13081.0,17:04,1 0 0 0 0 1 0 6 0,0 0 0 1 0 0 0 1 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,0.0
+2025-03-30,14:00,삼성,두산,20250330SSOB0,잠실,,잠실,두산,3.0,2.0,23750.0,16:26,1 0 2 0 0 0 0 0 0,0 0 1 1 0 0 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,1.0
+2025-03-30,14:00,LG,NC,,창원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-01,18:30,키움,두산,,잠실,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-01,18:30,삼성,KIA,,광주,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-01,18:30,LG,KT,,수원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-01,18:30,SSG,NC,,창원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-01,18:30,롯데,한화,,대전,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-02,18:30,LG,KT,20250402LGKT0,수원,,수원,KT,5.0,9.0,7829.0,21:36,1 0 1 0 3 0 0 0 0,8 1 0 0 0 0 0 0,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,1.0
+2025-04-02,18:30,롯데,한화,20250402LTHH0,대전,,대전,한화,6.0,2.0,16252.0,21:35,1 3 0 1 0 0 0 1 0,0 0 1 0 1 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-04-02,18:30,삼성,KIA,20250402SSHT0,광주,,광주,KIA,4.0,2.0,12172.0,21:25,0 0 0 2 0 0 0 2 0,0 0 2 0 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-04-02,18:30,키움,두산,20250402WOOB0,잠실,,잠실,두산,3.0,5.0,8336.0,21:14,0 0 3 0 0 0 0 0 0,0 1 0 2 0 0 0 2,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,2.0
+2025-04-02,18:30,SSG,NC,,창원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-03,18:30,LG,KT,20250403LGKT0,수원,,수원,KT,5.0,1.0,8627.0,21:32,0 2 0 0 1 0 0 2 0,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-04-03,18:30,롯데,한화,20250403LTHH0,대전,,대전,한화,4.0,2.0,16559.0,21:24,0 0 0 0 2 0 0 1 1,0 0 0 0 0 2 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,2.0
+2025-04-03,18:30,삼성,KIA,20250403SSHT0,광주,,광주,KIA,1.0,3.0,12826.0,20:55,0 0 0 0 0 0 0 0 1,0 1 2 0 0 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,1.0
+2025-04-03,18:30,키움,두산,20250403WOOB0,잠실,,잠실,두산,1.0,6.0,9131.0,21:04,0 0 0 0 0 0 1 0 0,3 0 0 1 0 0 1 1,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-04-03,18:30,SSG,NC,,창원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-04,18:30,한화,삼성,20250404HHSS0,대구,,대구,삼성,0.0,5.0,24000.0,21:03,0 0 0 0 0 0 0 0 0,1 0 2 0 2 0 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,1.0
+2025-04-04,18:30,KIA,LG,20250404HTLG0,잠실,,잠실,LG,2.0,8.0,23750.0,21:27,2 0 0 0 0 0 0 0 0,2 0 1 0 1 0 4 0,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,0.0
+2025-04-04,18:30,KT,SSG,20250404KTSK0,문학,,문학,SSG,2.0,3.0,13323.0,22:30,1 0 0 0 0 0 0 1 0 0 0,0 0 2 0 0 0 0 0 0 0 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,0.0
+2025-04-04,18:30,NC,키움,20250404NCWO0,고척,,고척,키움,1.0,5.0,5161.0,21:24,0 0 0 0 0 0 0 0 1,0 1 0 0 0 0 4 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,3.0
+2025-04-04,18:30,두산,롯데,20250404OBLT0,사직,,사직,롯데,15.0,3.0,17293.0,21:43,0 0 0 0 1 1 6 5 2,3 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-12.0,패,True,False,False,True,False,0.0
+2025-04-05,14:00,한화,삼성,20250405HHSS0,대구,,대구,삼성,7.0,6.0,24000.0,17:17,0 0 1 0 0 0 0 3 3,1 0 1 0 1 2 0 1 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-04-05,14:00,KIA,LG,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-05,17:00,NC,키움,20250405NCWO0,고척,,고척,키움,7.0,5.0,8895.0,20:29,0 0 3 2 0 2 0 0 0,0 3 0 1 1 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-04-05,17:00,두산,롯데,20250405OBLT0,사직,,사직,롯데,1.0,6.0,21807.0,20:01,0 0 0 0 0 0 0 0 1,0 0 0 1 3 2 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,1.0
+2025-04-05,17:00,KT,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-06,14:00,한화,삼성,20250406HHSS0,대구,,대구,삼성,0.0,10.0,24000.0,16:46,0 0 0 0 0 0 0 0 0,1 0 2 0 0 2 0 5,True,False,True,False,False,9.0,10.0,승,False,True,False,False,False,1.0
+2025-04-06,14:00,KIA,LG,20250406HTLG0,잠실,,잠실,LG,1.0,5.0,23750.0,16:32,0 0 0 0 0 0 1 0 0,0 3 0 1 0 0 1 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-04-06,14:00,KT,SSG,20250406KTSK0,문학,,문학,SSG,0.0,1.0,18679.0,16:27,0 0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0 1,True,False,True,False,True,9.0,1.0,승,False,True,False,False,False,0.0
+2025-04-06,14:00,NC,키움,20250406NCWO0,고척,,고척,키움,8.0,2.0,7041.0,17:11,0 0 2 0 0 0 1 3 2,0 0 0 0 0 2 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-04-06,14:00,두산,롯데,20250406OBLT0,사직,,사직,롯데,15.0,12.0,22665.0,18:52,0 0 3 3 0 1 0 7 1,2 3 0 1 1 2 3 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-04-08,18:30,한화,두산,20250408HHOB0,잠실,,잠실,두산,5.0,6.0,20986.0,21:54,3 0 0 0 0 0 1 1 0 0 0,1 0 0 3 0 0 0 1 0 0 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,0.0
+2025-04-08,18:30,KIA,롯데,20250408HTLT0,사직,,사직,롯데,5.0,4.0,14038.0,22:04,0 0 0 0 0 3 0 2 0,0 1 0 0 1 0 1 1 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-04-08,18:30,LG,키움,20250408LGWO0,고척,,고척,키움,13.0,1.0,10452.0,20:59,3 6 1 0 0 0 2 1 0,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-12.0,패,True,False,False,False,False,2.0
+2025-04-08,18:30,NC,KT,20250408NCKT0,수원,,수원,KT,2.0,3.0,5233.0,21:13,1 0 0 0 0 0 0 1 0,0 0 2 1 0 0 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,3.0
+2025-04-08,18:30,SSG,삼성,20250408SKSS0,대구,,대구,삼성,3.0,7.0,19327.0,21:18,0 0 1 0 1 0 0 1 0,2 0 0 1 0 4 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-04-09,18:30,한화,두산,20250409HHOB0,잠실,,잠실,두산,5.0,4.0,19300.0,21:30,0 1 0 0 3 1 0 0 0,0 1 2 0 1 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-04-09,18:30,KIA,롯데,20250409HTLT0,사직,,사직,롯데,3.0,1.0,13551.0,21:19,0 1 2 0 0 0 0 0 0,0 0 1 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,2.0
+2025-04-09,18:30,LG,키움,20250409LGWO0,고척,,고척,키움,0.0,4.0,9967.0,20:49,0 0 0 0 0 0 0 0 0,1 0 1 1 0 1 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,3.0
+2025-04-09,18:30,NC,KT,20250409NCKT0,수원,,수원,KT,1.0,4.0,3667.0,21:17,0 1 0 0 0 0 0 0 0,0 0 2 0 0 0 0 2,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-04-09,18:30,SSG,삼성,20250409SKSS0,대구,,대구,삼성,3.0,1.0,20632.0,21:50,0 0 0 0 0 0 1 0 0 0 2,0 0 0 0 1 0 0 0 0 0 0,True,False,True,True,False,11.0,-2.0,패,True,False,False,True,False,0.0
+2025-04-10,18:30,한화,두산,20250410HHOB0,잠실,,잠실,두산,7.0,2.0,21561.0,21:28,0 0 0 0 0 5 2 0 0,0 0 0 0 0 0 0 2 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,1.0
+2025-04-10,18:30,KIA,롯데,20250410HTLT0,사직,,사직,롯데,3.0,8.0,13726.0,21:45,0 0 0 2 1 0 0 0 0,0 6 0 0 0 0 0 2,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,3.0
+2025-04-10,18:30,LG,키움,20250410LGWO0,고척,,고척,키움,7.0,3.0,10627.0,21:12,0 3 3 0 0 0 1 0 0,0 0 0 0 0 1 0 0 2,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-04-10,18:30,NC,KT,20250410NCKT0,수원,,수원,KT,7.0,0.0,5086.0,20:52,0 1 0 1 1 0 1 3 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-04-10,18:30,SSG,삼성,20250410SKSS0,대구,,대구,삼성,2.0,3.0,21291.0,22:06,0 1 0 0 0 0 0 0 1 0,0 0 0 0 0 0 0 1 1 1,True,False,True,True,True,10.0,1.0,승,False,True,False,False,True,1.0
+2025-04-11,18:30,롯데,NC,20250411LTNC0,사직,,사직,NC,7.0,5.0,13728.0,21:47,4 0 0 0 0 1 0 1 1,0 1 0 1 0 3 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-04-11,18:30,두산,LG,20250411OBLG0,잠실,,잠실,LG,2.0,5.0,23750.0,20:59,0 0 1 0 1 0 0 0 0,0 1 0 0 0 0 3 1,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-04-11,18:30,SSG,KIA,20250411SKHT0,광주,,광주,KIA,9.0,3.0,20500.0,21:45,0 1 0 2 3 1 0 2 0,0 1 1 0 0 0 1 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,1.0
+2025-04-11,18:30,삼성,KT,20250411SSKT0,수원,,수원,KT,3.0,5.0,17416.0,21:08,0 0 0 0 0 1 2 0 0,0 0 2 1 0 2 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,1.0
+2025-04-11,18:30,키움,한화,20250411WOHH0,대전,,대전,한화,2.0,12.0,17000.0,21:33,0 0 0 0 0 0 2 0 0,1 2 0 0 2 0 7 0,True,False,True,False,False,9.0,10.0,승,False,True,False,False,False,0.0
+2025-04-12,14:00,두산,LG,20250412OBLG0,잠실,,잠실,LG,0.0,4.0,22938.0,18:25,0 0 0 0 0 0 0 0 0,0 0 0 2 0 0 0 2,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-04-12,14:00,삼성,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-12,17:00,롯데,NC,20250412LTNC0,사직,,사직,NC,2.0,0.0,15222.0,20:48,0 0 1 0 1 0 0 0,0 0 0 0 0 0 0,True,False,False,True,False,8.0,-2.0,패,True,False,False,False,False,1.0
+2025-04-12,17:00,키움,한화,20250412WOHH0,대전,,대전,한화,6.0,2.0,15457.0,20:29,1 1 0 2 1 0 0 0 1,0 0 0 0 2 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-04-12,17:00,SSG,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-13,14:00,롯데,NC,20250413LTNC0,사직,,사직,NC,6.0,9.0,21003.0,18:00,5 0 0 0 0 0 1 0 0,2 4 0 1 0 0 2 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,2.0
+2025-04-13,14:00,두산,LG,20250413OBLG0,잠실,,잠실,LG,9.0,2.0,23750.0,17:44,2 0 1 4 0 2 0 0 0,0 0 0 1 1 0 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-04-13,14:00,SSG,KIA,20250413SKHT0,광주,,광주,KIA,5.0,11.0,20500.0,16:35,0 0 2 0 0 0 0 0 3,0 2 0 0 2 4 1 2,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,2.0
+2025-04-13,14:00,삼성,KT,20250413SSKT0,수원,,수원,KT,5.0,6.0,18700.0,17:22,1 0 0 0 0 0 3 1 0,2 3 0 0 1 0 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-04-13,14:00,키움,한화,20250413WOHH0,대전,,대전,한화,1.0,7.0,17000.0,16:56,1 0 0 0 0 0 0 0 0,0 2 1 0 2 2 0 0,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,1.0
+2025-04-15,18:30,한화,SSG,20250415HHSK0,문학,,문학,SSG,2.0,0.0,15618.0,21:28,1 0 0 0 0 0 1 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,1.0
+2025-04-15,18:30,KT,KIA,20250415KTHT0,광주,,광주,KIA,0.0,1.0,10979.0,21:03,0 0 0 0 0 0 0 0 0,0 0 0 0 0 0 1 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-04-15,18:30,삼성,LG,20250415SSLG0,잠실,,잠실,LG,0.0,3.0,23750.0,20:54,0 0 0 0 0 0 0 0 0,1 0 0 0 0 0 0 2,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,1.0
+2025-04-15,18:30,키움,롯데,20250415WOLT0,사직,,사직,롯데,6.0,8.0,9714.0,21:55,0 3 1 0 1 0 0 1 0,0 0 0 2 2 1 0 3,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-04-15,18:30,두산,NC,,창원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-16,18:30,한화,SSG,20250416HHSK0,문학,,문학,SSG,10.0,4.0,16785.0,21:32,0 1 0 4 0 0 1 4 0,2 0 0 0 0 0 0 2 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,2.0
+2025-04-16,18:30,KT,KIA,20250416KTHT0,광주,,광주,KIA,3.0,0.0,12423.0,21:06,0 2 0 0 0 0 0 1 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-04-16,18:30,삼성,LG,20250416SSLG0,잠실,,잠실,LG,2.0,12.0,23750.0,21:18,2 0 0 0 0 0 0 0 0,0 2 1 3 3 3 0 0,True,False,True,True,False,9.0,10.0,승,False,True,False,False,True,0.0
+2025-04-16,18:30,키움,롯데,20250416WOLT0,사직,,사직,롯데,4.0,6.0,11679.0,21:28,0 0 0 0 0 0 2 2 0,1 1 0 3 1 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-04-16,18:30,두산,NC,,창원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-17,18:30,한화,SSG,20250417HHSK0,문학,,문학,SSG,4.0,2.0,18098.0,21:28,0 0 0 1 2 0 1 0 0,2 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,3.0
+2025-04-17,18:30,KT,KIA,20250417KTHT0,광주,,광주,KIA,4.0,5.0,12104.0,21:28,0 2 1 0 0 0 0 1 0,0 0 0 0 2 1 0 0 2,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,1.0
+2025-04-17,18:30,삼성,LG,20250417SSLG0,잠실,,잠실,LG,6.0,3.0,23750.0,21:45,0 0 0 2 2 1 0 1 0,0 0 1 0 0 0 0 1 1,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-04-17,18:30,키움,롯데,20250417WOLT0,사직,,사직,롯데,1.0,7.0,11812.0,21:43,0 0 0 0 0 0 0 1 0,0 4 0 0 1 1 1 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-04-17,18:30,두산,NC,,창원,기타,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-18,18:30,KIA,두산,20250418HTOB0,잠실,,잠실,두산,1.0,7.0,23750.0,21:41,0 0 0 0 1 0 0 0 0,1 0 1 0 1 1 3 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-04-18,18:30,KT,키움,20250418KTWO0,고척,,고척,키움,3.0,4.0,4666.0,21:42,0 0 2 0 1 0 0 0 0,3 0 0 0 0 0 0 0 1,True,False,True,False,True,9.0,1.0,승,False,True,False,False,False,4.0
+2025-04-18,18:30,LG,SSG,20250418LGSK0,문학,,문학,SSG,5.0,1.0,18091.0,21:11,0 0 0 1 0 1 0 3 0,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,4.0
+2025-04-18,18:30,롯데,삼성,20250418LTSS0,대구,,대구,삼성,8.0,1.0,24000.0,21:11,0 0 0 3 4 1 0 0 0,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-04-18,18:30,NC,한화,20250418NCHH0,대전,,대전,한화,4.0,12.0,17000.0,21:54,0 0 1 0 3 0 0 0 0,5 1 0 1 0 3 2 0,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,0.0
+2025-04-19,14:00,KIA,두산,20250419HTOB0,잠실,,잠실,두산,8.0,4.0,23750.0,17:39,0 0 1 3 0 2 0 0 2,1 0 1 2 0 0 0 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,0.0
+2025-04-19,14:00,LG,SSG,20250419LGSK0,문학,,문학,SSG,11.0,4.0,18727.0,20:13,0 2 0 3 0 0 0 6 0,0 0 0 1 0 3 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,5.0
+2025-04-19,17:00,KT,키움,20250419KTWO0,고척,,고척,키움,11.0,1.0,8281.0,19:46,4 0 4 1 2 0 0 0 0,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,0.0
+2025-04-19,17:00,롯데,삼성,20250419LTSS0,대구,,대구,삼성,3.0,10.0,24000.0,20:13,0 0 0 3 0 0 0 0 0,2 5 0 3 0 0 0 0,True,False,True,False,False,9.0,7.0,승,False,True,False,False,False,1.0
+2025-04-19,17:00,NC,한화,20250419NCHH0,대전,,대전,한화,2.0,7.0,17000.0,20:13,0 0 2 0 0,0 0 1 6,True,False,True,True,False,5.0,5.0,승,False,True,False,False,True,0.0
+2025-04-20,14:00,KIA,두산,20250420HTOB0,잠실,,잠실,두산,6.0,2.0,23750.0,17:47,0 0 0 0 0 0 3 0 3,0 0 0 0 0 2 0 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,1.0
+2025-04-20,14:00,KT,키움,20250420KTWO0,고척,,고척,키움,5.0,0.0,6859.0,16:34,0 0 0 0 2 3 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,1.0
+2025-04-20,14:00,LG,SSG,20250420LGSK0,문학,,문학,SSG,3.0,9.0,23000.0,16:57,0 0 0 3 0 0 0 0 0,1 1 3 0 1 0 3 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,6.0
+2025-04-20,14:00,롯데,삼성,20250420LTSS0,대구,,대구,삼성,4.0,3.0,24000.0,17:18,0 3 0 0 0 0 0 1 0,0 0 1 0 0 2 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-04-20,14:00,NC,한화,20250420NCHH0,대전,,대전,한화,1.0,7.0,17000.0,17:10,0 0 0 0 0 0 0 1 0,0 2 0 0 3 0 2 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-04-22,18:30,NC,LG,20250422NCLG0,잠실,,잠실,LG,6.0,5.0,12941.0,22:02,0 2 0 2 0 0 0 0 1 1,2 1 0 0 0 0 0 1 1 0,True,False,True,True,False,10.0,-1.0,패,True,False,True,True,False,1.0
+2025-04-22,18:30,두산,키움,20250422OBWO0,고척,,고척,키움,4.0,5.0,6809.0,21:04,0 0 0 0 0 0 0 1 3,0 2 2 0 0 1 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,2.0
+2025-04-22,18:30,SSG,KT,20250422SKKT0,수원,,수원,KT,3.0,9.0,5497.0,21:41,0 0 0 0 1 1 0 0 1,2 0 0 0 0 3 0 4,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-04-22,18:30,KIA,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-22,18:30,한화,롯데,,사직,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-04-23,18:30,한화,롯데,20250423HHLT0,사직,,사직,롯데,6.0,4.0,19376.0,21:26,5 1 0 0 0 0 0 0 0,0 1 0 1 0 0 2 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-04-23,18:30,KIA,삼성,20250423HTSS0,대구,,대구,삼성,2.0,7.0,22257.0,21:18,0 0 0 1 0 1 0 0 0,1 2 0 3 0 0 0 1,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,1.0
+2025-04-23,18:30,NC,LG,20250423NCLG0,잠실,,잠실,LG,0.0,3.0,17828.0,21:32,0 0 0 0 0 0 0 0 0,0 0 0 0 1 0 2 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,2.0
+2025-04-23,18:30,두산,키움,20250423OBWO0,고척,,고척,키움,8.0,2.0,6801.0,21:48,0 0 0 1 5 1 0 0 1,0 0 0 2 0 0 0 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,0.0
+2025-04-23,18:30,SSG,KT,20250423SKKT0,수원,,수원,KT,11.0,5.0,7581.0,21:02,6 3 1 0 0 1 0 0 0,0 0 0 1 0 1 3 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,0.0
+2025-04-24,18:30,한화,롯데,20250424HHLT0,사직,,사직,롯데,3.0,5.0,22669.0,21:28,0 3 0 0 0 0 0 0 0,0 0 0 1 0 3 0 1,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-04-24,18:30,KIA,삼성,20250424HTSS0,대구,,대구,삼성,5.0,17.0,24000.0,21:44,0 0 1 0 0 1 0 1 2,2 0 2 0 1 8 3 1,True,False,True,False,False,9.0,12.0,승,False,True,False,False,False,0.0
+2025-04-24,18:30,NC,LG,20250424NCLG0,잠실,,잠실,LG,3.0,1.0,19325.0,21:27,0 0 0 2 0 0 1 0 0,0 0 0 0 0 0 0 1 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-04-24,18:30,두산,키움,20250424OBWO0,고척,,고척,키움,9.0,3.0,7690.0,21:07,2 0 2 2 0 0 3 0 0,0 0 0 0 0 0 0 0 3,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-04-24,18:30,SSG,KT,20250424SKKT0,수원,,수원,KT,6.0,5.0,7815.0,21:43,1 3 0 1 0 0 1 0 0,0 0 0 0 0 1 4 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,1.0
+2025-04-25,18:30,KT,한화,20250425KTHH0,대전,,대전,한화,2.0,1.0,17000.0,21:24,0 0 0 1 0 0 0 0 1,0 0 0 0 0 0 1 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,1.0
+2025-04-25,18:30,LG,KIA,20250425LGHT0,광주,,광주,KIA,6.0,5.0,20500.0,22:05,0 0 3 0 0 2 0 1 0,0 1 0 4 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,2.0
+2025-04-25,18:30,롯데,두산,20250425LTOB0,잠실,,잠실,두산,8.0,2.0,23750.0,21:36,0 2 0 1 0 0 2 3 0,0 0 0 0 0 2 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,0.0
+2025-04-25,18:30,NC,삼성,20250425NCSS0,대구,,대구,삼성,6.0,10.0,24000.0,22:24,2 2 0 0 0 1 0 0 1,0 0 2 5 0 0 0 3,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-04-25,18:30,키움,SSG,20250425WOSK0,문학,,문학,SSG,3.0,4.0,12140.0,21:17,0 3 0 0 0 0 0 0 0,1 0 0 0 0 2 0 1,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-04-26,14:00,LG,KIA,20250426LGHT0,광주,,광주,KIA,4.0,8.0,20500.0,16:40,0 0 0 0 0 0 0 3 1,2 0 4 0 2 0 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,3.0
+2025-04-26,14:00,롯데,두산,20250426LTOB0,잠실,,잠실,두산,7.0,4.0,23750.0,17:22,0 0 0 0 0 1 1 2 3,0 2 0 0 1 0 0 0 1,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,1.0
+2025-04-26,17:00,KT,한화,20250426KTHH0,대전,,대전,한화,1.0,2.0,17000.0,19:06,0 0 0 0 0 0 0 1 0,0 0 1 1 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,2.0
+2025-04-26,17:00,NC,삼성,20250426NCSS0,대구,,대구,삼성,1.0,9.0,24000.0,20:22,0 0 1 0 0 0 0 0 0,3 0 0 1 0 2 0 3,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,0.0
+2025-04-26,17:00,키움,SSG,20250426WOSK0,문학,,문학,SSG,2.0,1.0,18641.0,20:00,0 0 0 0 0 0 0 1 0 1,1 0 0 0 0 0 0 0 0 0,True,False,True,True,False,10.0,-1.0,패,True,False,True,True,False,0.0
+2025-04-27,14:00,KT,한화,20250427KTHH0,대전,,대전,한화,3.0,4.0,17000.0,16:48,0 0 0 0 0 0 0 0 3,0 2 0 0 0 0 2 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-04-27,14:00,LG,KIA,20250427LGHT0,광주,,광주,KIA,2.0,3.0,20500.0,16:36,0 0 0 0 0 2 0 0 0,1 0 0 1 0 0 1 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-04-27,14:00,롯데,두산,20250427LTOB0,잠실,,잠실,두산,4.0,13.0,23750.0,17:23,0 0 0 0 3 0 1 0 0,0 0 0 6 3 0 4 0,True,False,True,False,False,9.0,9.0,승,False,True,False,False,False,2.0
+2025-04-27,14:00,NC,삼성,20250427NCSS0,대구,,대구,삼성,4.0,8.0,24000.0,17:01,0 0 0 0 0 2 2 0 0,3 0 0 0 1 2 2 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-04-27,14:00,키움,SSG,20250427WOSK0,문학,,문학,SSG,7.0,3.0,16422.0,17:05,0 0 4 3 0 0 0 0 0,0 0 0 1 0 0 0 1 1,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-04-29,18:30,KT,두산,20250429KTOB0,잠실,,잠실,두산,3.0,2.0,14138.0,21:18,0 2 0 0 0 0 0 1 0,0 0 0 0 0 0 0 0 2,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-04-29,18:30,LG,한화,20250429LGHH0,대전,,대전,한화,2.0,3.0,17000.0,21:01,0 0 2 0 0 0 0 0 0,0 1 0 2 0 0 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-04-29,18:30,롯데,키움,20250429LTWO0,고척,,고척,키움,9.0,3.0,13203.0,21:33,0 3 0 0 0 0 3 2 1,1 0 0 0 0 0 0 2 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,0.0
+2025-04-29,18:30,NC,KIA,20250429NCHT0,광주,,광주,KIA,3.0,13.0,10575.0,21:58,0 3 0 0 0 0 0 0 0,0 0 2 0 2 5 4 0,True,False,True,True,False,9.0,10.0,승,False,True,False,False,True,0.0
+2025-04-29,18:30,삼성,SSG,20250429SSSK0,문학,,문학,SSG,3.0,1.0,15481.0,21:45,1 0 0 0 0 0 0 1 1,0 0 1 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,2.0
+2025-04-30,18:30,KT,두산,20250430KTOB0,잠실,,잠실,두산,8.0,3.0,17158.0,21:15,3 1 0 0 0 0 4 0 0,0 0 1 1 1 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,1.0
+2025-04-30,18:30,LG,한화,20250430LGHH0,대전,,대전,한화,2.0,5.0,17000.0,21:03,0 0 0 0 1 0 1 0 0,0 1 0 0 0 0 2 2,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-04-30,18:30,롯데,키움,20250430LTWO0,고척,,고척,키움,10.0,9.0,14367.0,21:49,0 0 0 7 0 2 1 0 0,0 1 0 0 2 0 2 0 4,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-04-30,18:30,NC,KIA,20250430NCHT0,광주,,광주,KIA,7.0,0.0,15139.0,21:25,0 0 0 1 1 0 5 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-04-30,18:30,삼성,SSG,20250430SSSK0,문학,,문학,SSG,6.0,6.0,18998.0,21:58,0 1 2 0 0 0 1 0 0 2 0,0 1 2 0 1 0 0 0 0 2 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,3.0
+2025-05-01,18:30,KT,두산,20250501KTOB0,잠실,,잠실,두산,3.0,3.0,19883.0,22:11,1 0 0 0 0 0 0 0 2 0 0,0 0 0 1 0 2 0 0 0 0 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,2.0
+2025-05-01,18:30,롯데,키움,20250501LTWO0,고척,,고척,키움,5.0,0.0,16000.0,21:14,2 0 0 1 0 0 0 1 1,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,2.0
+2025-05-01,18:30,삼성,SSG,20250501SSSK0,문학,,문학,SSG,1.0,4.0,22993.0,21:17,1 0 0 0 0 0 0 0 0,0 0 2 0 0 1 0 1,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,3.0
+2025-05-01,18:30,NC,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-01,18:30,LG,한화,,대전,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-02,18:30,한화,KIA,20250502HHHT0,광주,,광주,KIA,3.0,2.0,20500.0,22:20,0 0 0 0 2 0 0 0 0 0 1,1 0 0 0 1 0 0 0 0 0 0,True,False,True,True,False,11.0,-1.0,패,True,False,True,True,False,1.0
+2025-05-02,18:30,NC,롯데,20250502NCLT0,사직,,사직,롯데,3.0,4.0,22669.0,21:39,0 0 0 0 0 0 0 3 0,2 0 0 0 0 0 0 2,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-05-02,18:30,두산,삼성,20250502OBSS0,대구,,대구,삼성,2.0,6.0,24000.0,21:21,0 0 2 0 0 0 0 0 0,1 0 0 0 0 0 1 4,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,1.0
+2025-05-02,18:30,SSG,LG,20250502SKLG0,잠실,,잠실,LG,2.0,1.0,23750.0,21:28,2 0 0 0 0 0 0 0 0,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,4.0
+2025-05-02,18:30,키움,KT,20250502WOKT0,수원,,수원,KT,5.0,3.0,12275.0,21:33,0 0 0 1 0 4 0 0 0,0 0 0 0 0 1 0 2 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-05-03,14:00,한화,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-03,17:00,NC,롯데,20250503NCLT0,사직,,사직,롯데,13.0,4.0,22669.0,20:16,2 1 1 0 1 3 1 1 3,0 3 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,0.0
+2025-05-03,17:00,두산,삼성,20250503OBSS0,대구,,대구,삼성,6.0,1.0,24000.0,19:42,0 0 0 0 0 6 0 0 0,0 0 0 1 0 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,0.0
+2025-05-03,17:00,SSG,LG,20250503SKLG0,잠실,,잠실,LG,1.0,4.0,23750.0,19:30,0 0 0 0 0 0 1 0 0,0 0 4 0 0 0 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,5.0
+2025-05-03,17:00,키움,KT,20250503WOKT0,수원,,수원,KT,0.0,9.0,15210.0,19:49,0 0 0 0 0 0 0 0 0,1 3 0 0 4 0 1 0,True,False,True,False,False,9.0,9.0,승,False,True,False,False,False,1.0
+2025-05-04,14:00,한화,KIA,20250504HHHT0,광주,,광주,KIA,3.0,1.0,20500.0,16:52,0 0 0 0 1 0 0 2 0,0 1 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,2.0
+2025-05-04,14:00,NC,롯데,20250504NCLT0,사직,,사직,롯데,9.0,6.0,22669.0,17:24,0 0 3 1 0 1 3 1 0,0 0 0 6 0 0 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,1.0
+2025-05-04,14:00,두산,삼성,20250504OBSS0,대구,,대구,삼성,11.0,6.0,24000.0,16:56,4 2 0 2 2 0 1 0 0,3 0 1 1 0 0 0 0 1,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,1.0
+2025-05-04,14:00,SSG,LG,20250504SKLG0,잠실,,잠실,LG,4.0,12.0,23750.0,16:44,1 0 0 0 0 2 0 0 1,5 0 0 0 4 0 0 3,True,False,True,True,False,9.0,8.0,승,False,True,False,False,True,0.0
+2025-05-04,14:00,키움,KT,20250504WOKT0,수원,,수원,KT,4.0,5.0,15160.0,16:39,0 0 0 0 0 4 0 0 0,0 0 0 1 2 0 2 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-05-05,14:00,KIA,키움,20250505HTWO0,고척,,고척,키움,13.0,1.0,16000.0,17:12,0 4 0 3 0 6 0 0 0,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-12.0,패,True,False,False,False,False,2.0
+2025-05-05,14:00,LG,두산,20250505LGOB0,잠실,,잠실,두산,2.0,5.0,23750.0,16:36,0 0 0 0 1 0 1 0 0,1 0 1 0 2 0 0 1,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-05-05,14:00,NC,KT,20250505NCKT0,수원,,수원,KT,6.0,2.0,12015.0,16:44,0 0 0 0 2 0 0 4 0,0 0 0 0 0 0 0 0 2,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-05-05,14:00,SSG,롯데,20250505SKLT0,사직,,사직,롯데,7.0,1.0,22669.0,16:14,3 0 3 0 0 1 0 0 0,0 0 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,2.0
+2025-05-05,14:00,삼성,한화,20250505SSHH0,대전,,대전,한화,1.0,3.0,17000.0,16:33,0 0 0 0 0 1 0 0 0,1 0 1 0 0 0 0 1,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-05-06,14:00,KIA,키움,20250506HTWO0,고척,,고척,키움,5.0,3.0,16000.0,17:13,1 2 0 0 0 0 0 2 0,2 0 0 0 1 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,3.0
+2025-05-06,14:00,LG,두산,20250506LGOB0,잠실,,잠실,두산,5.0,1.0,23750.0,16:46,1 1 0 0 0 3 0 0 0,1 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-05-06,14:00,NC,KT,20250506NCKT0,수원,,수원,KT,6.0,3.0,9743.0,17:10,1 0 2 0 0 0 1 0 2,0 0 0 0 0 0 2 1 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,1.0
+2025-05-06,14:00,SSG,롯데,20250506SKLT0,사직,,사직,롯데,0.0,6.0,22669.0,16:34,0 0 0 0 0 0 0 0 0,1 0 1 2 2 0 0 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,3.0
+2025-05-06,14:00,삼성,한화,20250506SSHH0,대전,,대전,한화,1.0,3.0,17000.0,16:56,0 0 1 0 0 0 0 0 0,0 0 0 0 2 1 0 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-05-07,18:30,KIA,키움,20250507HTWO0,고척,,고척,키움,10.0,11.0,16000.0,22:08,0 0 0 1 0 4 0 5 0,0 0 1 0 0 2 0 8,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,4.0
+2025-05-07,18:30,LG,두산,20250507LGOB0,잠실,,잠실,두산,2.0,5.0,23750.0,21:15,0 0 2 0 0 0 0 0 0,0 0 0 0 1 4 0 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,1.0
+2025-05-07,18:30,NC,KT,20250507NCKT0,수원,,수원,KT,12.0,2.0,3598.0,21:26,0 0 2 0 4 0 2 0 4,0 0 0 0 1 0 0 1 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,2.0
+2025-05-07,18:30,SSG,롯데,20250507SKLT0,사직,,사직,롯데,2.0,6.0,22669.0,21:04,0 0 0 0 0 0 0 1 1,0 0 5 0 0 0 1 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-05-07,18:30,삼성,한화,20250507SSHH0,대전,,대전,한화,6.0,10.0,17000.0,22:02,1 1 0 0 0 0 0 0 4,0 1 1 2 0 0 6 0,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-05-09,18:30,한화,키움,20250509HHWO0,고척,,고척,키움,7.0,5.0,16000.0,21:45,0 0 1 0 1 0 2 0 3,2 0 0 2 0 0 0 0 1,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-05-09,18:30,NC,두산,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-09,18:30,LG,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-09,18:30,KIA,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-09,18:30,롯데,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-10,14:00,한화,키움,20250510HHWO0,고척,,고척,키움,9.0,1.0,16000.0,17:12,0 0 2 3 0 0 0 2 2,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,1.0
+2025-05-10,14:00,LG,삼성,20250510LGSS1,대구,,대구,삼성,5.0,4.0,24000.0,16:49,4 0 0 0 1 0 0 0 0,0 0 3 0 0 0 0 1 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,5.0
+2025-05-10,14:00,NC,두산,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-10,14:00,KIA,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-10,14:00,롯데,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-10,17:00,KIA,SSG,20250510HTSK0,문학,,문학,SSG,5.0,4.0,23000.0,20:22,1 0 0 0 0 1 0 2 1,0 0 0 0 0 0 2 1 1,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,2.0
+2025-05-10,17:00,LG,삼성,20250510LGSS2,대구,,대구,삼성,4.0,1.0,24000.0,20:53,0 1 0 0 3 0 0 0 0,0 0 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,6.0
+2025-05-10,17:00,롯데,KT,20250510LTKT0,수원,,수원,KT,8.0,5.0,18700.0,20:32,1 2 1 0 4 0 0 0 0,3 0 2 0 0 0 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,3.0
+2025-05-10,17:00,NC,두산,20250510NCOB0,잠실,,잠실,두산,6.0,6.0,20206.0,20:20,0 0 0 0 2 1 0 1 2,1 0 0 2 0 0 0 2 1,True,False,True,True,False,9.0,0.0,무,False,False,False,False,False,0.0
+2025-05-11,14:00,한화,키움,20250511HHWO0,고척,,고척,키움,8.0,0.0,16000.0,16:36,0 0 1 0 2 2 0 0 3,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,2.0
+2025-05-11,14:00,KIA,SSG,20250511HTSK1,문학,,문학,SSG,4.0,8.0,23000.0,17:13,0 0 0 1 2 1 0 0 0,0 3 1 3 1 0 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,3.0
+2025-05-11,14:00,LG,삼성,20250511LGSS0,대구,,대구,삼성,7.0,4.0,24000.0,17:03,1 1 0 0 0 1 3 1 0,0 0 1 0 0 3 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,7.0
+2025-05-11,14:00,롯데,KT,20250511LTKT1,수원,,수원,KT,6.0,1.0,18700.0,16:55,3 0 1 0 0 1 0 0 1,1 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,4.0
+2025-05-11,14:00,NC,두산,20250511NCOB1,잠실,,잠실,두산,11.0,5.0,19366.0,17:04,0 6 2 1 0 1 1 0 0,4 0 0 0 0 1 0 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,0.0
+2025-05-11,17:00,KIA,SSG,20250511HTSK2,문학,,문학,SSG,1.0,5.0,23000.0,20:52,0 0 0 1 0 0 0 0 0,0 0 0 0 0 5 0 0,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-05-11,17:00,롯데,KT,20250511LTKT2,수원,,수원,KT,1.0,1.0,14470.0,21:24,0 0 0 1 0 0 0 0 0,1 0 0 0 0 0 0 0 0,True,False,True,False,False,9.0,0.0,무,False,False,False,False,False,5.0
+2025-05-11,17:00,NC,두산,20250511NCOB2,잠실,,잠실,두산,5.0,2.0,9172.0,21:08,0 1 4 0 0 0 0 0 0,0 2 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,1.0
+2025-05-13,18:30,KT,삼성,20250513KTSS0,포항,,포항,삼성,3.0,5.0,10758.0,21:30,0 0 0 0 0 0 0 2 1,0 2 0 0 2 0 0 1,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,8.0
+2025-05-13,18:30,롯데,KIA,20250513LTHT0,광주,,광주,KIA,1.0,4.0,16824.0,21:38,0 0 0 0 0 1 0 0 0,0 0 0 0 3 0 0 1,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,2.0
+2025-05-13,18:30,NC,SSG,20250513NCSK0,문학,,문학,SSG,3.0,6.0,12746.0,21:11,2 0 0 0 0 0 1 0 0,0 0 0 0 0 2 0 4,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-05-13,18:30,두산,한화,20250513OBHH0,대전,,대전,한화,4.0,3.0,17000.0,22:22,0 0 0 0 1 0 0 2 0 0 1,0 0 0 1 0 0 0 0 2 0 0,True,False,True,True,False,11.0,-1.0,패,True,False,True,True,False,0.0
+2025-05-13,18:30,키움,LG,20250513WOLG0,잠실,,잠실,LG,6.0,9.0,18080.0,21:59,0 0 0 0 3 3 0 0 0,1 2 1 2 0 0 1 2,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-05-14,18:30,KT,삼성,20250514KTSS0,포항,,포항,삼성,3.0,2.0,12120.0,21:09,0 0 0 2 0 1 0 0 0,0 0 0 1 0 1 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-05-14,18:30,롯데,KIA,20250514LTHT0,광주,,광주,KIA,4.0,0.0,18641.0,21:39,0 0 0 2 0 0 0 2 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-05-14,18:30,NC,SSG,20250514NCSK0,문학,,문학,SSG,6.0,3.0,11409.0,21:32,0 1 4 0 0 0 1 0 0,0 0 1 0 0 0 0 2 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-05-14,18:30,두산,한화,20250514OBHH0,대전,,대전,한화,7.0,1.0,17000.0,21:28,2 0 0 1 0 0 0 2 2,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-05-14,18:30,키움,LG,20250514WOLG0,잠실,,잠실,LG,0.0,12.0,18286.0,21:30,0 0 0 0 0 0 0 0 0,0 0 4 0 0 5 1 2,True,False,True,False,False,9.0,12.0,승,False,True,False,False,False,0.0
+2025-05-15,18:30,KT,삼성,20250515KTSS0,포항,,포항,삼성,0.0,13.0,12120.0,21:23,0 0 0 0 0 0 0 0 0,3 0 0 2 0 0 6 2,True,False,True,False,False,9.0,13.0,승,False,True,False,False,False,1.0
+2025-05-15,18:30,롯데,KIA,20250515LTHT0,광주,,광주,KIA,6.0,7.0,17452.0,21:48,0 0 1 0 0 1 2 2 0,0 0 5 1 0 0 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-05-15,18:30,NC,SSG,20250515NCSK0,문학,,문학,SSG,0.0,4.0,10081.0,21:02,0 0 0 0 0 0 0 0 0,0 0 0 0 0 3 0 1,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,1.0
+2025-05-15,18:30,두산,한화,20250515OBHH0,대전,,대전,한화,8.0,2.0,17000.0,21:24,0 4 1 0 1 1 0 0 1,1 1 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,2.0
+2025-05-15,18:30,키움,LG,20250515WOLG0,잠실,,잠실,LG,2.0,6.0,18119.0,21:11,0 0 0 0 0 0 1 1 0,0 0 0 3 0 0 0 3,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-05-16,18:30,KT,LG,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-16,18:30,삼성,롯데,,사직,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-16,18:30,두산,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-16,18:30,SSG,한화,,대전,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-16,18:30,키움,NC,,울산,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-17,14:00,KT,LG,20250517KTLG1,잠실,,잠실,LG,12.0,4.0,22963.0,17:36,2 0 0 2 0 2 1 0 5,0 0 0 2 0 1 1 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,0.0
+2025-05-17,14:00,두산,KIA,20250517OBHT1,광주,,광주,KIA,2.0,5.0,16854.0,17:08,0 0 0 1 1 0 0 0 0,1 0 2 0 0 0 1 1,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-05-17,14:00,SSG,한화,20250517SKHH1,대전,,대전,한화,0.0,1.0,17000.0,16:50,0 0 0 0 0 0 0 0 0,0 0 0 1 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,3.0
+2025-05-17,14:00,삼성,롯데,20250517SSLT1,사직,,사직,롯데,5.0,7.0,22669.0,17:19,0 3 1 0 1 0 0 0 0,0 0 0 0 0 5 0 2,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-05-17,14:00,키움,NC,20250517WONC1,울산,,울산,NC,2.0,3.0,2297.0,17:12,0 1 0 0 0 0 1 0 0,0 0 0 0 2 0 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-05-17,17:00,KT,LG,20250517KTLG2,잠실,,잠실,LG,7.0,6.0,17811.0,22:45,0 0 0 0 1 3 1 2 0,0 2 1 0 3 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-05-17,17:00,두산,KIA,20250517OBHT2,광주,,광주,KIA,1.0,4.0,20500.0,20:53,0 1 0 0 0 0 0 0 0,1 0 3 0 0 0 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-05-17,17:00,SSG,한화,20250517SKHH2,대전,,대전,한화,5.0,2.0,17000.0,20:45,0 0 0 0 4 0 0 1 0,1 0 0 0 0 0 0 0 1,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-05-17,17:00,삼성,롯데,20250517SSLT2,사직,,사직,롯데,7.0,8.0,22669.0,21:52,1 1 0 0 4 0 1 0 0,0 0 5 1 1 0 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-05-17,17:00,키움,NC,20250517WONC2,울산,,울산,NC,3.0,2.0,5513.0,21:08,1 0 1 0 0 0 1 0 0,1 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-05-18,14:00,KT,LG,20250518KTLG0,잠실,,잠실,LG,1.0,5.0,23029.0,16:27,0 0 1 0 0 0 0 0 0,3 0 2 0 0 0 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,2.0
+2025-05-18,14:00,두산,KIA,20250518OBHT0,광주,,광주,KIA,4.0,5.0,20500.0,18:08,0 0 0 1 1 1 1 0 0 0,0 0 0 2 2 0 0 0 0 1,True,False,True,True,True,10.0,1.0,승,False,True,False,False,True,0.0
+2025-05-18,14:00,SSG,한화,20250518SKHH0,대전,,대전,한화,7.0,3.0,17000.0,17:21,1 2 1 0 0 0 0 3 0,0 0 1 1 0 0 0 1 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-05-18,14:00,삼성,롯데,20250518SSLT0,사직,,사직,롯데,3.0,6.0,22669.0,17:03,0 0 0 0 0 1 2 0 0,0 0 2 0 3 0 0 1,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-05-18,14:00,키움,NC,20250518WONC0,울산,,울산,NC,0.0,5.0,6456.0,16:29,0 0 0 0 0 0 0 0 0,0 0 0 0 0 3 0 2,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,1.0
+2025-05-20,18:30,한화,NC,20250520HHNC0,울산,,울산,NC,4.0,1.0,4497.0,21:05,0 1 0 0 0 3 0 0 0,0 0 0 0 0 0 0 1 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-05-20,18:30,KIA,KT,20250520HTKT0,수원,,수원,KT,3.0,5.0,16064.0,21:07,0 0 0 0 0 2 0 0 1,2 0 0 0 3 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,1.0
+2025-05-20,18:30,LG,롯데,20250520LGLT0,사직,,사직,롯데,17.0,9.0,22669.0,22:18,3 7 0 4 0 0 0 3 0,0 0 2 1 0 6 0 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,0.0
+2025-05-20,18:30,SSG,두산,20250520SKOB0,잠실,,잠실,두산,5.0,3.0,17782.0,21:33,0 2 2 0 0 0 0 1 0,0 0 0 1 2 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,3.0
+2025-05-20,18:30,삼성,키움,20250520SSWO0,고척,,고척,키움,6.0,3.0,13106.0,22:04,0 0 0 0 0 1 0 0 1 0 4,0 0 0 0 1 0 0 0 1 0 1,True,False,True,True,False,11.0,-3.0,패,True,False,False,True,False,1.0
+2025-05-21,18:30,한화,NC,20250521HHNC0,울산,,울산,NC,2.0,5.0,4183.0,21:42,0 0 2 0 0 0 0 0 0,1 0 0 1 2 0 0 1,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,1.0
+2025-05-21,18:30,KIA,KT,20250521HTKT0,수원,,수원,KT,1.0,3.0,16302.0,21:13,0 0 1 0 0 0 0 0 0,2 0 0 0 0 1 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-05-21,18:30,LG,롯데,20250521LGLT0,사직,,사직,롯데,7.0,7.0,22669.0,22:26,1 2 0 0 1 1 2 0 0 0 0,0 2 0 2 1 0 0 2 0 0 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,1.0
+2025-05-21,18:30,SSG,두산,20250521SKOB0,잠실,,잠실,두산,9.0,1.0,14052.0,21:19,0 3 0 0 4 0 0 2 0,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,4.0
+2025-05-21,18:30,삼성,키움,20250521SSWO0,고척,,고척,키움,6.0,1.0,13193.0,21:13,0 0 0 2 0 1 0 2 1,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,2.0
+2025-05-22,18:30,한화,NC,20250522HHNC0,울산,,울산,NC,3.0,4.0,5005.0,21:35,0 2 0 0 0 1 0 0 0,1 1 0 0 0 2 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-05-22,18:30,KIA,KT,20250522HTKT0,수원,,수원,KT,8.0,3.0,16705.0,21:10,2 1 1 0 3 0 0 0 1,3 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,0.0
+2025-05-22,18:30,LG,롯데,20250522LGLT0,사직,,사직,롯데,4.0,11.0,22669.0,21:44,0 0 3 0 0 1 0 0 0,2 0 3 2 0 0 1 3,True,False,True,True,False,9.0,7.0,승,False,True,False,False,True,1.0
+2025-05-22,18:30,SSG,두산,20250522SKOB0,잠실,,잠실,두산,5.0,6.0,14592.0,21:39,0 0 1 2 1 0 0 0 1,0 0 0 0 0 0 1 5,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,5.0
+2025-05-22,18:30,삼성,키움,20250522SSWO0,고척,,고척,키움,2.0,0.0,12926.0,21:06,0 0 0 0 0 0 0 2 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,3.0
+2025-05-23,18:30,KIA,삼성,20250523HTSS0,대구,,대구,삼성,7.0,6.0,24000.0,22:02,0 2 1 0 1 0 0 3 0,0 2 0 2 0 0 0 2 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-05-23,18:30,KT,키움,20250523KTWO0,고척,,고척,키움,7.0,5.0,4239.0,21:31,0 0 0 0 1 6 0 0 0,0 0 0 2 1 0 1 0 1,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,4.0
+2025-05-23,18:30,LG,SSG,20250523LGSK0,문학,,문학,SSG,3.0,2.0,20150.0,21:12,0 0 2 0 0 0 0 1 0,1 0 0 0 0 0 0 0 1,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-05-23,18:30,롯데,한화,20250523LTHH0,대전,,대전,한화,2.0,4.0,17000.0,20:49,0 1 0 0 0 0 0 0 1,0 0 0 0 2 1 1 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,2.0
+2025-05-23,18:30,NC,두산,20250523NCOB0,잠실,,잠실,두산,1.0,1.0,17944.0,22:21,0 0 0 0 0 0 0 1 0,0 0 0 0 1 0 0 0 0,True,False,True,False,False,9.0,0.0,무,False,False,False,False,False,0.0
+2025-05-24,14:00,KT,키움,20250524KTWO0,고척,,고척,키움,10.0,4.0,7315.0,17:23,4 1 0 1 2 1 1 0 0,1 1 0 0 1 1 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,5.0
+2025-05-24,14:00,롯데,한화,20250524LTHH0,대전,,대전,한화,8.0,6.0,17000.0,18:34,0 1 2 0 0 0 3 0 0 2,0 0 3 0 3 0 0 0 0 0,True,False,True,True,False,10.0,-2.0,패,True,False,False,True,False,0.0
+2025-05-24,17:00,KIA,삼성,20250524HTSS0,대구,,대구,삼성,4.0,8.0,24000.0,21:01,0 0 0 3 0 0 1 0 0,0 0 0 3 0 0 1 4,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,1.0
+2025-05-24,17:00,LG,SSG,20250524LGSK0,문학,,문학,SSG,4.0,5.0,23000.0,20:05,0 0 1 0 2 0 0 1 0,0 0 2 0 1 1 0 0 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,2.0
+2025-05-24,17:00,NC,두산,20250524NCOB0,잠실,,잠실,두산,5.0,1.0,22279.0,20:04,0 0 1 0 0 3 0 1 0,0 0 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-05-25,14:00,KIA,삼성,20250525HTSS0,대구,,대구,삼성,2.0,3.0,24000.0,16:38,1 0 0 0 0 0 1 0 0,2 0 0 0 0 0 0 0 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,0.0
+2025-05-25,14:00,KT,키움,20250525KTWO0,고척,,고척,키움,2.0,0.0,6809.0,16:41,0 0 1 0 0 1 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,6.0
+2025-05-25,14:00,LG,SSG,20250525LGSK0,문학,,문학,SSG,9.0,3.0,23000.0,16:54,0 0 0 0 4 0 2 1 2,0 0 0 0 0 0 0 0 3,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,0.0
+2025-05-25,14:00,롯데,한화,20250525LTHH0,대전,,대전,한화,7.0,8.0,17000.0,17:40,0 0 0 0 6 0 0 0 1 0,4 2 0 0 0 1 0 0 0 1,True,False,True,False,True,10.0,1.0,승,False,True,False,False,False,1.0
+2025-05-25,14:00,NC,두산,20250525NCOB0,잠실,,잠실,두산,3.0,5.0,20534.0,17:09,2 1 0 0 0 0 0 0 0,0 1 1 0 2 0 0 1,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-05-27,18:30,한화,LG,20250527HHLG0,잠실,,잠실,LG,1.0,2.0,23750.0,21:05,0 0 0 0 0 1 0 0 0,2 0 0 0 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-05-27,18:30,롯데,삼성,20250527LTSS0,대구,,대구,삼성,3.0,7.0,24000.0,21:34,0 0 0 0 0 1 0 2 0,0 4 0 0 0 0 3 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-05-27,18:30,NC,SSG,20250527NCSK0,문학,,문학,SSG,1.0,1.0,12124.0,21:43,0 0 0 0 0 0 0 1 0 0 0,0 1 0 0 0 0 0 0 0 0 0,True,False,True,False,False,11.0,0.0,무,False,False,False,False,False,1.0
+2025-05-27,18:30,두산,KT,20250527OBKT0,수원,,수원,KT,1.0,2.0,8355.0,20:47,0 0 0 0 0 0 0 1 0,0 0 0 0 0 2 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-05-27,18:30,키움,KIA,20250527WOHT0,광주,,광주,KIA,5.0,7.0,15351.0,21:42,0 2 0 0 0 0 1 0 2,0 0 0 0 3 0 4 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,2.0
+2025-05-28,18:30,한화,LG,20250528HHLG0,잠실,,잠실,LG,6.0,5.0,23750.0,21:51,1 0 3 0 0 0 0 0 0 0 2,0 0 0 1 0 1 2 0 0 0 1,True,False,False,True,False,11.0,-1.0,패,True,False,True,False,False,0.0
+2025-05-28,18:30,NC,SSG,20250528NCSK0,문학,,문학,SSG,5.0,13.0,12747.0,21:36,0 0 4 0 0 1 0 0 0,2 4 0 0 2 2 3 0,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,1.0
+2025-05-28,18:30,두산,KT,20250528OBKT0,수원,,수원,KT,12.0,3.0,8822.0,21:35,4 0 1 0 1 0 4 2 0,0 0 0 0 0 3 0 0 0,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,0.0
+2025-05-28,18:30,키움,KIA,20250528WOHT0,광주,,광주,KIA,7.0,13.0,16517.0,21:59,2 0 0 0 4 0 0 0 1,0 1 1 0 3 5 0 3,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,0.0
+2025-05-28,18:30,롯데,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-05-29,18:30,한화,LG,20250529HHLG0,잠실,,잠실,LG,1.0,3.0,23750.0,21:53,0 0 0 0 0 1 0 0 0,0 0 0 0 0 1 1 1,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-05-29,18:30,롯데,삼성,20250529LTSS0,대구,,대구,삼성,3.0,9.0,24000.0,22:02,1 0 0 1 0 0 1 0 0,0 0 0 0 4 3 1 1,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,0.0
+2025-05-29,18:30,NC,SSG,20250529NCSK0,문학,,문학,SSG,5.0,6.0,13466.0,21:34,0 0 2 1 1 0 1 0 0,3 0 1 0 2 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-05-29,18:30,두산,KT,20250529OBKT0,수원,,수원,KT,2.0,12.0,9238.0,21:34,0 0 0 0 1 0 1 0 0,0 0 1 2 7 0 2 0,True,False,True,False,False,9.0,10.0,승,False,True,False,False,False,1.0
+2025-05-29,18:30,키움,KIA,20250529WOHT0,광주,,광주,KIA,3.0,3.0,18127.0,22:07,0 0 2 0 0 0 1 0 0 0 0,2 0 0 1 0 0 0 0 0 0 0,True,False,True,False,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-05-30,18:30,한화,NC,20250530HHNC0,창원,,창원,NC,7.0,1.0,12395.0,21:09,0 0 1 1 2 0 3 0 0,1 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,3.0
+2025-05-30,18:30,KIA,KT,20250530HTKT0,수원,,수원,KT,1.0,3.0,18700.0,21:18,0 0 0 0 0 0 0 1 0,0 0 1 1 1 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-05-30,18:30,두산,키움,20250530OBWO0,고척,,고척,키움,9.0,4.0,9182.0,21:55,0 0 2 0 0 0 7 0 0,1 0 2 0 1 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,9.0
+2025-05-30,18:30,SSG,롯데,20250530SKLT0,사직,,사직,롯데,5.0,6.0,22669.0,21:57,0 2 0 0 1 0 2 0 0,1 0 1 0 2 0 2 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,3.0
+2025-05-30,18:30,삼성,LG,20250530SSLG0,잠실,,잠실,LG,4.0,3.0,23750.0,21:30,0 0 1 0 0 0 1 2 0,0 0 1 0 0 0 0 0 2,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-05-31,14:00,한화,NC,20250531HHNC0,창원,,창원,NC,9.0,6.0,16741.0,17:48,1 0 0 0 1 1 0 0 6,0 1 0 0 1 0 0 1 3,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,4.0
+2025-05-31,14:00,KIA,KT,20250531HTKT0,수원,,수원,KT,1.0,5.0,18700.0,17:12,0 0 0 0 1 0 0 0 0,0 0 1 0 0 0 0 4,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-05-31,17:00,두산,키움,20250531OBWO0,고척,,고척,키움,0.0,1.0,13456.0,19:22,0 0 0 0 0 0 0 0 0,1 0 0 0 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,10.0
+2025-05-31,17:00,SSG,롯데,20250531SKLT0,사직,,사직,롯데,4.0,1.0,22669.0,20:14,0 0 1 3 0 0 0 0 0,0 0 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-05-31,17:00,삼성,LG,20250531SSLG0,잠실,,잠실,LG,4.0,2.0,23750.0,19:47,0 3 0 0 0 1 0 0 0,0 1 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,1.0
+2025-06-01,14:00,두산,키움,20250601OBWO0,고척,,고척,키움,0.0,1.0,12350.0,16:39,0 0 0 0 0 0 0 0 0,0 1 0 0 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-06-01,17:00,한화,NC,20250601HHNC0,창원,,창원,NC,5.0,16.0,14906.0,20:20,3 0 0 0 0 0 2 0 0,0 2 0 0 0 4 7 3,True,False,True,True,False,9.0,11.0,승,False,True,False,False,True,5.0
+2025-06-01,17:00,KIA,KT,20250601HTKT0,수원,,수원,KT,5.0,3.0,18700.0,20:07,3 1 0 0 0 0 0 0 1,3 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-06-01,17:00,SSG,롯데,20250601SKLT0,사직,,사직,롯데,4.0,3.0,22669.0,20:11,0 0 0 0 0 0 3 0 1,0 0 0 1 0 0 2 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-06-01,17:00,삼성,LG,20250601SSLG0,잠실,,잠실,LG,6.0,4.0,23750.0,20:27,1 0 2 0 0 0 0 2 1,1 0 2 1 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,2.0
+2025-06-03,14:00,KT,한화,20250603KTHH0,대전,,대전,한화,1.0,10.0,17000.0,16:48,0 0 0 0 0 0 0 0 1,1 0 1 3 4 0 0 1,True,False,True,False,False,9.0,9.0,승,False,True,False,False,False,1.0
+2025-06-03,14:00,LG,NC,20250603LGNC0,창원,,창원,NC,15.0,0.0,13937.0,17:07,1 0 0 5 3 1 0 5 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-15.0,패,True,False,False,False,False,0.0
+2025-06-03,17:00,KIA,두산,20250603HTOB0,잠실,,잠실,두산,11.0,3.0,23750.0,20:24,3 0 0 3 0 0 0 5 0,1 0 0 0 1 0 0 0 1,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,2.0
+2025-06-03,17:00,삼성,SSG,20250603SSSK0,문학,,문학,SSG,4.0,6.0,23000.0,19:46,0 0 0 0 1 2 0 0 1,3 0 0 1 0 1 0 1,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-06-03,17:00,키움,롯데,20250603WOLT0,사직,,사직,롯데,0.0,8.0,22669.0,19:53,0 0 0 0 0 0 0 0 0,4 0 0 0 0 0 2 2,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,2.0
+2025-06-04,18:30,KIA,두산,20250604HTOB0,잠실,,잠실,두산,8.0,3.0,23750.0,21:51,0 1 0 2 0 2 0 1 2,1 0 1 0 1 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,3.0
+2025-06-04,18:30,KT,한화,20250604KTHH0,대전,,대전,한화,3.0,4.0,17000.0,21:21,0 0 0 2 0 0 0 0 1,0 0 0 0 0 1 3 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-06-04,18:30,LG,NC,20250604LGNC0,창원,,창원,NC,5.0,6.0,5235.0,21:48,0 0 0 0 2 0 1 1 1,0 0 3 0 1 1 1 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-06-04,18:30,삼성,SSG,20250604SSSK0,문학,,문학,SSG,1.0,4.0,15706.0,21:12,0 0 0 0 0 0 0 0 1,0 0 2 0 0 2 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-06-04,18:30,키움,롯데,20250604WOLT0,사직,,사직,롯데,9.0,6.0,22669.0,22:10,0 0 0 3 0 3 0 1 2,1 0 1 0 1 0 2 0 1,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-06-05,18:30,KIA,두산,20250605HTOB0,잠실,,잠실,두산,1.0,2.0,23750.0,21:51,0 0 0 0 1 0 0 0 0 0,1 0 0 0 0 0 0 0 0 1,True,False,True,False,True,10.0,1.0,승,False,True,False,False,False,4.0
+2025-06-05,18:30,KT,한화,20250605KTHH0,대전,,대전,한화,7.0,0.0,17000.0,21:18,1 0 3 0 0 0 3 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-06-05,18:30,LG,NC,20250605LGNC0,창원,,창원,NC,3.0,1.0,8957.0,21:29,2 0 0 1 0 0 0 0 0,0 1 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-06-05,18:30,삼성,SSG,20250605SSSK0,문학,,문학,SSG,3.0,1.0,19273.0,21:46,0 0 0 0 1 0 1 0 1,0 0 0 0 0 0 1 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-06-05,18:30,키움,롯데,20250605WOLT0,사직,,사직,롯데,10.0,5.0,22669.0,21:41,4 1 0 4 0 0 0 0 1,0 0 0 0 3 0 0 0 2,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,1.0
+2025-06-06,17:00,한화,KIA,20250606HHHT0,광주,,광주,KIA,2.0,3.0,20500.0,19:46,0 0 0 0 0 0 1 0 1,0 1 1 0 0 0 1 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-06-06,17:00,LG,키움,20250606LGWO0,고척,,고척,키움,1.0,2.0,16000.0,19:59,0 0 0 1 0 0 0 0 0 0,0 0 0 0 0 0 0 1 0 1,True,False,True,True,True,10.0,1.0,승,False,True,False,False,True,0.0
+2025-06-06,17:00,롯데,두산,20250606LTOB0,잠실,,잠실,두산,2.0,5.0,23750.0,19:41,0 0 0 0 0 0 0 2 0,1 1 0 0 0 2 1 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-06-06,17:00,NC,삼성,20250606NCSS0,대구,,대구,삼성,3.0,7.0,24000.0,19:38,0 2 1 0 0 0 0 0 0,0 2 0 1 3 0 0 1,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-06-06,17:00,SSG,KT,20250606SKKT0,수원,,수원,KT,3.0,10.0,18700.0,19:53,0 0 0 0 0 3 0 0 0,0 0 1 4 2 0 1 2,True,False,True,False,False,9.0,7.0,승,False,True,False,False,False,0.0
+2025-06-07,17:00,한화,KIA,20250607HHHT0,광주,,광주,KIA,3.0,2.0,20500.0,20:49,0 0 0 2 0 0 0 0 0 0 1,0 0 0 0 1 1 0 0 0 0 0,True,False,False,True,False,11.0,-1.0,패,True,False,True,False,False,0.0
+2025-06-07,17:00,LG,키움,20250607LGWO0,고척,,고척,키움,1.0,4.0,16000.0,19:11,0 0 1 0 0 0 0 0 0,0 0 1 0 2 0 0 1,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-06-07,17:00,롯데,두산,20250607LTOB0,잠실,,잠실,두산,9.0,4.0,23750.0,19:50,0 1 4 0 0 1 3 0 0,1 0 0 3 0 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,0.0
+2025-06-07,17:00,NC,삼성,20250607NCSS0,대구,,대구,삼성,11.0,7.0,24000.0,20:33,2 0 2 2 0 0 3 0 2,3 3 0 0 1 0 0 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,0.0
+2025-06-07,17:00,SSG,KT,20250607SKKT0,수원,,수원,KT,2.0,3.0,16755.0,20:01,0 0 0 1 0 0 0 1 0,0 0 0 0 0 3 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-06-08,14:00,LG,키움,20250608LGWO0,고척,,고척,키움,7.0,2.0,16000.0,16:39,1 0 0 0 0 1 5 0 0,0 0 0 0 0 0 0 0 2,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,0.0
+2025-06-08,17:00,한화,KIA,20250608HHHT0,광주,,광주,KIA,6.0,7.0,18586.0,20:50,1 2 2 0 0 0 0 1 0 0,2 0 0 1 0 2 0 1 0 1,True,False,True,True,True,10.0,1.0,승,False,True,False,False,True,1.0
+2025-06-08,17:00,롯데,두산,20250608LTOB0,잠실,,잠실,두산,4.0,2.0,23750.0,20:05,1 0 0 1 0 0 2 0 0,0 0 0 1 0 0 1 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,1.0
+2025-06-08,17:00,NC,삼성,20250608NCSS0,대구,,대구,삼성,0.0,1.0,24000.0,19:11,0 0 0 0 0 0 0 0 0,1 0 0 0 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-06-08,17:00,SSG,KT,20250608SKKT0,수원,,수원,KT,3.0,2.0,13026.0,19:48,0 2 0 0 1 0 0 0 0,0 1 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-06-10,18:30,롯데,KT,20250610LTKT0,수원,,수원,KT,3.0,12.0,10809.0,21:23,0 0 3 0 0 0 0 0 0,1 0 4 2 1 0 4 0,True,False,True,True,False,9.0,9.0,승,False,True,False,False,True,1.0
+2025-06-10,18:30,NC,키움,20250610NCWO0,고척,,고척,키움,2.0,2.0,4004.0,22:17,0 0 0 0 0 0 2 0 0 0 0,1 0 0 0 1 0 0 0 0 0 0,True,False,True,False,False,11.0,0.0,무,False,False,False,False,False,1.0
+2025-06-10,18:30,두산,한화,20250610OBHH0,대전,,대전,한화,2.0,6.0,16691.0,21:12,0 0 0 0 0 0 0 0 2,0 0 0 0 0 1 5 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,1.0
+2025-06-10,18:30,SSG,LG,20250610SKLG0,잠실,,잠실,LG,6.0,2.0,17221.0,21:38,1 3 0 0 1 0 0 1 0,0 0 2 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-06-10,18:30,삼성,KIA,20250610SSHT0,광주,,광주,KIA,8.0,0.0,15887.0,21:23,0 0 0 2 0 0 1 5 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,0.0
+2025-06-11,18:30,롯데,KT,20250611LTKT0,수원,,수원,KT,4.0,3.0,11777.0,21:44,0 0 1 0 0 0 0 3 0,0 0 0 3 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-06-11,18:30,NC,키움,20250611NCWO0,고척,,고척,키움,7.0,1.0,4034.0,21:31,1 0 0 0 3 1 0 2 0,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-06-11,18:30,두산,한화,20250611OBHH0,대전,,대전,한화,1.0,9.0,17000.0,21:14,0 0 0 1 0 0 0 0 0,0 4 0 0 1 2 0 2,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,0.0
+2025-06-11,18:30,SSG,LG,20250611SKLG0,잠실,,잠실,LG,4.0,6.0,18192.0,21:39,0 1 0 0 2 0 0 1 0,0 2 0 0 0 1 3 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-06-11,18:30,삼성,KIA,20250611SSHT0,광주,,광주,KIA,3.0,6.0,17320.0,21:35,0 0 2 0 0 0 0 0 1,0 1 0 0 0 4 0 1,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,1.0
+2025-06-12,18:30,롯데,KT,20250612LTKT0,수원,,수원,KT,12.0,7.0,12378.0,22:42,0 0 4 1 1 0 1 0 0 5,2 4 0 0 0 0 0 0 1 0,True,False,True,True,False,10.0,-5.0,패,True,False,False,True,False,1.0
+2025-06-12,18:30,NC,키움,20250612NCWO0,고척,,고척,키움,8.0,6.0,4410.0,22:22,1 0 3 0 1 0 0 0 1 2,0 4 0 1 0 0 0 1 0 0,True,False,True,True,False,10.0,-2.0,패,True,False,False,True,False,2.0
+2025-06-12,18:30,두산,한화,20250612OBHH0,대전,,대전,한화,2.0,3.0,17000.0,21:24,2 0 0 0 0 0 0 0 0,2 0 0 0 0 0 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-06-12,18:30,SSG,LG,20250612SKLG0,잠실,,잠실,LG,6.0,8.0,18321.0,22:07,0 2 0 1 0 1 0 0 2,1 0 0 1 4 0 1 1,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-06-12,18:30,삼성,KIA,20250612SSHT0,광주,,광주,KIA,2.0,1.0,16761.0,21:12,2 0 0 0 0 0 0 0 0,0 0 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-06-13,18:30,KIA,NC,20250613HTNC0,창원,,창원,NC,1.0,4.0,8362.0,21:12,0 0 0 0 1,2 0 0 0 2,True,False,True,False,False,5.0,3.0,승,False,True,False,False,False,0.0
+2025-06-13,18:30,키움,두산,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-13,18:30,KT,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-13,18:30,롯데,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-13,18:30,LG,한화,,대전,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-14,17:00,KIA,NC,20250614HTNC0,창원,,창원,NC,9.0,8.0,15000.0,20:18,3 1 0 4 0 0 0 0 1,0 1 2 0 0 0 0 1 4,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-06-14,17:00,KT,삼성,20250614KTSS0,대구,,대구,삼성,10.0,3.0,24000.0,19:49,0 0 4 1 5 0 0 0 0,0 0 0 0 0 0 0 3 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-06-14,17:00,LG,한화,20250614LGHH0,대전,,대전,한화,2.0,2.0,17000.0,20:50,0 0 0 0 1 0 0 1 0 0 0,0 0 0 0 0 0 2 0 0 0 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-06-14,17:00,롯데,SSG,20250614LTSK0,문학,,문학,SSG,4.0,2.0,23000.0,19:50,0 1 0 0 0 1 0 2 0,0 0 0 1 0 0 0 0 1,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,2.0
+2025-06-14,17:00,키움,두산,20250614WOOB0,잠실,,잠실,두산,1.0,4.0,18390.0,19:46,0 0 0 0 0 0 1 0 0,1 0 0 1 0 2 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,5.0
+2025-06-15,17:00,KIA,NC,20250615HTNC0,창원,,창원,NC,4.0,2.0,12470.0,20:14,0 0 3 0 0 0 1 0 0,0 0 0 0 0 0 2 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,1.0
+2025-06-15,17:00,KT,삼성,20250615KTSS0,대구,,대구,삼성,16.0,4.0,24000.0,20:05,2 3 1 0 5 4 0 0 1,1 0 1 0 0 1 0 0 1,True,False,False,True,False,9.0,-12.0,패,True,False,False,False,False,1.0
+2025-06-15,17:00,LG,한화,20250615LGHH0,대전,,대전,한화,5.0,10.0,17000.0,21:48,0 0 2 2 0 0 0 0 1,0 0 0 4 5 0 0 1,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,0.0
+2025-06-15,17:00,롯데,SSG,20250615LTSK0,문학,,문학,SSG,0.0,1.0,20960.0,19:36,0 0 0 0 0 0 0 0 0,0 0 0 0 0 1 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,3.0
+2025-06-15,17:00,키움,두산,20250615WOOB0,잠실,,잠실,두산,2.0,3.0,11744.0,19:43,0 0 0 0 0 2 0 0 0,0 0 0 2 1 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-06-17,18:30,한화,롯데,20250617HHLT0,사직,,사직,롯데,6.0,0.0,22669.0,20:55,0 0 3 0 0 0 0 3 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-06-17,18:30,KT,KIA,20250617KTHT0,광주,,광주,KIA,3.0,10.0,10596.0,21:36,0 1 0 1 0 0 0 1 0,4 0 0 0 0 4 0 2,True,False,True,False,False,9.0,7.0,승,False,True,False,False,False,0.0
+2025-06-17,18:30,NC,LG,20250617NCLG0,잠실,,잠실,LG,6.0,2.0,15069.0,21:38,0 1 1 0 1 0 0 1 2,0 0 0 0 2 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-06-17,18:30,두산,삼성,20250617OBSS0,대구,,대구,삼성,1.0,12.0,23044.0,21:17,0 0 0 0 0 0 0 1 0,2 4 2 1 0 1 1 1,True,False,True,False,False,9.0,11.0,승,False,True,False,False,False,2.0
+2025-06-17,18:30,SSG,키움,20250617SKWO0,고척,,고척,키움,11.0,1.0,6205.0,22:05,0 0 0 2 0 1 1 7 0,0 0 0 0 0 0 1 0 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,5.0
+2025-06-18,18:30,한화,롯데,20250618HHLT0,사직,,사직,롯데,3.0,6.0,22669.0,21:20,0 0 0 0 1 0 0 2 0,0 4 0 2 0 0 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,2.0
+2025-06-18,18:30,KT,KIA,20250618KTHT0,광주,,광주,KIA,3.0,5.0,16311.0,21:24,0 0 0 3 0 0 0 0 0,0 0 0 0 3 0 2 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-06-18,18:30,NC,LG,20250618NCLG0,잠실,,잠실,LG,8.0,9.0,16103.0,22:23,0 0 2 3 1 1 0 1 0,1 2 0 1 4 0 0 0 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,2.0
+2025-06-18,18:30,두산,삼성,20250618OBSS0,대구,,대구,삼성,3.0,6.0,23385.0,21:29,0 0 1 0 2 0 0 0 0 0,0 0 0 0 0 2 0 1 0 3,True,False,True,True,True,10.0,3.0,승,False,True,False,False,True,0.0
+2025-06-18,18:30,SSG,키움,20250618SKWO0,고척,,고척,키움,2.0,3.0,6941.0,21:49,1 0 0 0 0 0 0 1 0,0 0 2 0 1 0 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,6.0
+2025-06-19,18:30,한화,롯데,20250619HHLT0,사직,,사직,롯데,3.0,4.0,22669.0,21:21,0 0 0 0 0 0 0 3 0,1 1 0 0 0 0 2 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-06-19,18:30,KT,KIA,20250619KTHT0,광주,,광주,KIA,0.0,5.0,14079.0,21:12,0 0 0 0 0 0 0 0 0,0 1 0 1 0 1 2 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-06-19,18:30,NC,LG,20250619NCLG0,잠실,,잠실,LG,3.0,0.0,15636.0,21:13,0 0 0 0 1 0 2 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-06-19,18:30,두산,삼성,20250619OBSS0,대구,,대구,삼성,9.0,8.0,23355.0,22:05,0 4 1 2 0 0 0 2 0,5 0 2 0 0 0 1 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-06-19,18:30,SSG,키움,20250619SKWO0,고척,,고척,키움,4.0,2.0,7032.0,22:18,0 0 0 1 0 0 0 0 1 0 2,1 0 1 0 0 0 0 0 0 0 0,True,False,True,True,False,11.0,-2.0,패,True,False,False,True,False,0.0
+2025-06-20,18:30,삼성,롯데,20250620SSLT0,사직,,사직,롯데,1.0,3.0,21911.0,21:39,0 0 0 0 0 0 1 0 0,0 2 0 0 0 0 0 1,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-06-20,18:30,두산,LG,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-20,18:30,KIA,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-20,18:30,NC,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-20,18:30,키움,한화,,대전,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-21,17:00,KIA,SSG,20250621HTSK0,문학,,문학,SSG,5.0,5.0,23000.0,21:02,0 0 0 0 4 0 0 1 0 0 0,0 0 0 0 1 1 0 1 2 0 0,True,False,False,True,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-06-21,17:00,NC,KT,20250621NCKT0,수원,,수원,KT,5.0,7.0,13680.0,20:13,0 0 0 1 0 2 0 2 0,0 0 0 0 0 0 0 7,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,3.0
+2025-06-21,17:00,두산,LG,20250621OBLG0,잠실,,잠실,LG,6.0,5.0,23750.0,20:01,1 0 0 2 1 2 0 0 0,1 0 0 3 0 0 0 0 1,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-06-21,17:00,삼성,롯데,,사직,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-21,17:00,키움,한화,,대전,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-22,17:00,KIA,SSG,20250622HTSK0,문학,,문학,SSG,5.0,4.0,23000.0,20:16,0 0 0 0 1 0 1 2 1,0 0 0 0 0 0 3 0 1,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-06-22,17:00,NC,KT,20250622NCKT0,수원,,수원,KT,2.0,0.0,12059.0,19:40,0 0 0 0 0 0 0 2 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-06-22,17:00,두산,LG,20250622OBLG0,잠실,,잠실,LG,5.0,13.0,23750.0,20:08,0 0 0 0 1 0 0 4 0,4 2 3 1 0 0 1 2,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,2.0
+2025-06-22,17:00,삼성,롯데,20250622SSLT0,사직,,사직,롯데,6.0,9.0,22669.0,20:08,3 1 2 0 0 0 0 0 0,0 1 2 0 0 0 6 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-06-22,17:00,키움,한화,20250622WOHH0,대전,,대전,한화,4.0,10.0,17000.0,20:22,0 0 0 0 0 2 2 0 0,1 2 0 4 2 1 0 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,2.0
+2025-06-24,18:30,KIA,키움,20250624HTWO0,고척,,고척,키움,6.0,9.0,16000.0,21:46,3 0 0 1 1 1 0 0 0,0 0 3 3 0 3 0 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,2.0
+2025-06-24,18:30,LG,KT,20250624LGKT0,수원,,수원,KT,0.0,5.0,9335.0,22:56,0 0 0 0 0 0 0 0 0,0 0 1 0 0 2 2 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,1.0
+2025-06-24,18:30,SSG,두산,20250624SKOB0,잠실,,잠실,두산,0.0,5.0,12141.0,21:19,0 0 0 0 0 0,0 0 3 2 0,True,False,True,False,False,6.0,5.0,승,False,True,False,False,False,1.0
+2025-06-24,18:30,한화,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-24,18:30,롯데,NC,,창원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-25,18:30,한화,삼성,20250625HHSS0,대구,,대구,삼성,2.0,7.0,24000.0,21:06,0 0 0 0 1 0 0 0 1,2 2 1 1 1 0 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,3.0
+2025-06-25,18:30,KIA,키움,20250625HTWO0,고척,,고척,키움,6.0,3.0,16000.0,21:31,0 0 1 3 0 0 1 0 1,0 0 0 2 0 0 0 0 1,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-06-25,18:30,롯데,NC,20250625LTNC0,창원,,창원,NC,2.0,7.0,15587.0,21:33,0 1 0 1 0 0 0 0 0,0 0 1 1 0 1 1 3,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,0.0
+2025-06-25,18:30,SSG,두산,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-25,18:30,LG,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-06-26,18:30,한화,삼성,20250626HHSS0,대구,,대구,삼성,3.0,1.0,24000.0,21:32,0 0 0 0 0 2 0 1 0,0 0 0 1 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-06-26,18:30,KIA,키움,20250626HTWO0,고척,,고척,키움,5.0,5.0,16000.0,22:58,1 0 0 1 1 0 1 0 0 0 1,0 0 1 0 3 0 0 0 0 0 1,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,1.0
+2025-06-26,18:30,LG,KT,20250626LGKT0,수원,,수원,KT,4.0,3.0,13365.0,21:19,0 0 0 0 2 0 0 0 2,0 0 0 2 0 0 1 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-06-26,18:30,롯데,NC,20250626LTNC0,창원,,창원,NC,7.0,6.0,16335.0,22:10,0 0 3 0 4 0 0 0 0,3 0 0 2 0 0 0 0 1,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-06-26,18:30,SSG,두산,20250626SKOB0,잠실,,잠실,두산,4.0,1.0,13553.0,21:28,0 0 0 1 0 3 0 0 0,1 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-06-27,18:30,한화,SSG,20250627HHSK0,문학,,문학,SSG,6.0,8.0,23000.0,21:32,3 2 0 1 0 0 0 0 0,0 0 3 0 1 1 3 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-06-27,18:30,KIA,LG,20250627HTLG0,잠실,,잠실,LG,3.0,4.0,23750.0,21:29,0 0 0 2 0 0 0 1 0,0 0 0 0 0 3 0 1,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-06-27,18:30,KT,롯데,20250627KTLT0,사직,,사직,롯데,11.0,8.0,22669.0,22:22,0 2 3 0 1 1 3 1 0,2 1 5 0 0 0 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-06-27,18:30,두산,NC,20250627OBNC0,창원,,창원,NC,9.0,10.0,8025.0,21:46,1 1 0 3 0 3 1 0 0,3 2 0 0 0 2 0 3,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-06-27,18:30,삼성,키움,20250627SSWO0,고척,,고척,키움,4.0,5.0,16000.0,21:19,0 0 4 0 0 0 0 0 0,0 0 0 1 0 2 0 2,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-06-28,17:00,한화,SSG,20250628HHSK0,문학,,문학,SSG,5.0,2.0,23183.0,19:58,0 0 0 0 0 4 0 1 0,0 0 1 0 0 0 0 1 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-06-28,17:00,KIA,LG,20250628HTLG0,잠실,,잠실,LG,9.0,8.0,23750.0,21:06,0 4 3 0 0 2 0 0 0,1 0 4 2 0 0 1 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-06-28,17:00,KT,롯데,20250628KTLT0,사직,,사직,롯데,4.0,0.0,22669.0,20:26,1 0 0 0 1 2 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-06-28,17:00,두산,NC,20250628OBNC0,창원,,창원,NC,1.0,3.0,12961.0,19:30,0 0 0 0 0 1 0 0 0,0 1 0 0 0 0 0 2,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-06-28,17:00,삼성,키움,20250628SSWO0,고척,,고척,키움,0.0,9.0,16000.0,19:27,0 0 0 0 0 0 0 0 0,3 1 0 0 4 0 0 1,True,False,True,False,False,9.0,9.0,승,False,True,False,False,False,0.0
+2025-06-29,14:00,삼성,키움,20250629SSWO0,고척,,고척,키움,7.0,10.0,16000.0,17:17,0 0 0 2 0 1 4 0 0,3 0 1 1 3 2 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-06-29,17:00,한화,SSG,20250629HHSK0,문학,,문학,SSG,0.0,2.0,23000.0,19:38,0 0 0 0 0 0 0 0 0,0 1 0 0 0 1 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,1.0
+2025-06-29,17:00,KIA,LG,20250629HTLG0,잠실,,잠실,LG,12.0,2.0,23750.0,20:04,0 0 0 0 0 6 0 3 3,0 0 1 0 0 0 1 0 0,True,False,True,True,False,9.0,-10.0,패,True,False,False,True,False,1.0
+2025-06-29,17:00,KT,롯데,20250629KTLT0,사직,,사직,롯데,5.0,10.0,22669.0,20:24,0 0 1 2 0 0 0 2 0,0 0 2 2 1 3 1 1,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,2.0
+2025-06-29,17:00,두산,NC,20250629OBNC0,창원,,창원,NC,7.0,3.0,9894.0,20:06,0 3 0 1 0 0 0 1 2,0 0 0 0 0 2 1 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-07-01,18:30,LG,롯데,20250701LGLT0,사직,,사직,롯데,3.0,2.0,19627.0,21:13,0 0 2 0 0 0 1 0 0,0 0 1 0 0 0 0 1 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-07-01,18:30,NC,한화,20250701NCHH0,대전,,대전,한화,4.0,8.0,17000.0,21:41,2 0 0 2 0 0 0 0 0,0 0 0 0 1 0 1 6,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,1.0
+2025-07-01,18:30,SSG,KIA,20250701SKHT0,광주,,광주,KIA,2.0,3.0,11782.0,21:34,0 1 1 0 0 0 0 0 0,0 0 0 0 2 0 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-07-01,18:30,삼성,두산,20250701SSOB0,잠실,,잠실,두산,4.0,1.0,18022.0,21:10,0 2 0 0 0 0 0 2 0,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-07-01,18:30,키움,KT,20250701WOKT0,수원,,수원,KT,7.0,3.0,5616.0,21:23,1 0 0 5 1 0 0 0 0,0 0 0 1 0 1 1 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-07-02,18:30,LG,롯데,20250702LGLT0,사직,,사직,롯데,2.0,5.0,20661.0,21:12,0 0 0 0 0 0 0 0 2,0 0 0 2 0 3 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,1.0
+2025-07-02,18:30,NC,한화,20250702NCHH0,대전,,대전,한화,2.0,0.0,17000.0,21:09,0 0 0 1 0 0 1 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-07-02,18:30,SSG,KIA,20250702SKHT0,광주,,광주,KIA,8.0,5.0,11827.0,21:39,2 0 2 3 1 0 0 0 0,1 0 0 1 0 3 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-07-02,18:30,삼성,두산,20250702SSOB0,잠실,,잠실,두산,0.0,5.0,20448.0,21:25,0 0 0 0 0 0 0 0 0,0 0 0 1 0 0 0 4,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,1.0
+2025-07-02,18:30,키움,KT,20250702WOKT0,수원,,수원,KT,2.0,4.0,6787.0,21:22,0 0 0 0 0 0 1 1 0,0 0 0 2 2 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,2.0
+2025-07-03,18:30,LG,롯데,20250703LGLT0,사직,,사직,롯데,0.0,2.0,21914.0,21:03,0 0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 2,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-07-03,18:30,NC,한화,20250703NCHH0,대전,,대전,한화,7.0,7.0,17000.0,23:10,2 0 0 1 2 0 1 0 0 1 0,2 0 0 3 0 1 0 0 0 1 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,1.0
+2025-07-03,18:30,SSG,KIA,20250703SKHT0,광주,,광주,KIA,2.0,3.0,13013.0,21:08,0 0 1 0 1 0 0 0 0,2 0 0 0 0 0 1 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-07-03,18:30,삼성,두산,20250703SSOB0,잠실,,잠실,두산,6.0,4.0,21525.0,21:42,0 0 0 0 0 0 1 0 5,0 0 2 0 1 0 0 0 1,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-07-03,18:30,키움,KT,20250703WOKT0,수원,,수원,KT,2.0,6.0,8540.0,21:28,0 0 0 1 0 0 0 1 0,0 0 3 0 2 0 0 1,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,0.0
+2025-07-04,18:30,한화,키움,20250704HHWO0,고척,,고척,키움,2.0,1.0,16000.0,21:08,0 0 1 0 0 0 0 0 1,1 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,2.0
+2025-07-04,18:30,KT,두산,20250704KTOB0,잠실,,잠실,두산,6.0,3.0,16101.0,21:57,1 0 0 4 1 0 0 0 0,0 0 0 1 0 0 2 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,1.0
+2025-07-04,18:30,LG,삼성,20250704LGSS0,대구,,대구,삼성,1.0,4.0,24000.0,21:19,0 0 0 0 0 0 0 0 1,0 1 0 0 0 2 1 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-07-04,18:30,롯데,KIA,20250704LTHT0,광주,,광주,KIA,5.0,7.0,20500.0,22:01,0 0 0 0 0 0 2 3 0,0 0 2 0 0 0 0 5,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-07-04,18:30,SSG,NC,20250704SKNC0,창원,,창원,NC,4.0,0.0,11147.0,21:09,0 0 0 0 1 0 0 3 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-07-05,18:00,한화,키움,20250705HHWO0,고척,,고척,키움,6.0,4.0,16000.0,21:33,0 0 0 2 0 0 0 2 2,0 0 0 0 3 0 0 1 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,3.0
+2025-07-05,18:00,KT,두산,20250705KTOB0,잠실,,잠실,두산,2.0,6.0,19774.0,20:49,0 0 0 0 1 0 1 0 0,0 0 0 0 5 0 1 0,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,2.0
+2025-07-05,18:00,LG,삼성,20250705LGSS0,대구,,대구,삼성,6.0,7.0,24000.0,21:18,1 0 1 0 1 0 2 1 0,0 0 0 0 2 3 1 1,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-07-05,18:00,롯데,KIA,20250705LTHT0,광주,,광주,KIA,0.0,13.0,20500.0,20:49,0 0 0 0 0 0 0 0 0,2 2 0 1 8 0 0 0,True,False,True,False,False,9.0,13.0,승,False,True,False,False,False,0.0
+2025-07-05,18:00,SSG,NC,20250705SKNC0,창원,,창원,NC,6.0,1.0,12028.0,21:12,1 0 0 4 0 1 0 0 0,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,1.0
+2025-07-06,14:00,한화,키움,20250706HHWO0,고척,,고척,키움,10.0,1.0,16000.0,17:03,0 3 0 0 0 0 4 0 3,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,4.0
+2025-07-06,18:00,KT,두산,20250706KTOB0,잠실,,잠실,두산,7.0,8.0,23750.0,21:07,0 0 2 2 0 1 0 1 1,1 0 0 0 1 1 0 5,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-07-06,18:00,LG,삼성,20250706LGSS0,대구,,대구,삼성,4.0,2.0,24000.0,20:43,0 0 0 0 3 0 0 1 0,0 0 0 1 0 1 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-07-06,18:00,롯데,KIA,20250706LTHT0,광주,,광주,KIA,5.0,2.0,20500.0,21:26,1 0 2 0 1 0 0 1 0,0 2 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-07-06,18:00,SSG,NC,20250706SKNC0,창원,,창원,NC,2.0,3.0,7726.0,21:07,0 1 1 0 0 0 0 0 0,0 2 0 0 0 1 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,2.0
+2025-07-08,18:30,KIA,한화,20250708HTHH0,대전,,대전,한화,8.0,14.0,17000.0,21:58,1 0 2 0 0 0 0 5 0,3 0 6 0 4 0 1 0,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,0.0
+2025-07-08,18:30,KT,SSG,20250708KTSK0,문학,,문학,SSG,1.0,7.0,10812.0,21:59,0 0 0 1 0 0 0 0 0,0 1 0 0 0 2 1 3,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,1.0
+2025-07-08,18:30,두산,롯데,20250708OBLT0,사직,,사직,롯데,8.0,5.0,18541.0,21:41,0 1 0 0 0 1 1 4 1,0 0 0 0 4 0 1 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-07-08,18:30,삼성,NC,20250708SSNC0,창원,,창원,NC,9.0,10.0,8294.0,22:03,0 0 4 3 0 0 0 0 2,3 0 1 0 0 1 5 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-07-08,18:30,키움,LG,20250708WOLG0,잠실,,잠실,LG,3.0,4.0,16098.0,21:33,2 0 0 1 0 0 0 0 0,0 1 0 1 0 0 2 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-07-09,18:30,KIA,한화,20250709HTHH0,대전,,대전,한화,4.0,7.0,17000.0,21:41,0 2 0 1 0 0 0 1 0,0 0 0 5 2 0 0 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-07-09,18:30,KT,SSG,20250709KTSK0,문학,,문학,SSG,10.0,3.0,10259.0,21:25,0 2 1 2 2 0 1 0 2,0 0 1 0 0 1 0 1 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-07-09,18:30,두산,롯데,20250709OBLT0,사직,,사직,롯데,4.0,5.0,19071.0,22:45,0 1 0 0 0 0 0 0 3 0 0,1 2 0 0 0 0 0 0 1 0 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,1.0
+2025-07-09,18:30,삼성,NC,20250709SSNC0,창원,,창원,NC,0.0,3.0,9220.0,21:14,0 0 0 0 0 0 0 0 0,1 1 0 0 1 0 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-07-09,18:30,키움,LG,20250709WOLG0,잠실,,잠실,LG,6.0,12.0,16400.0,21:47,0 0 0 0 1 3 1 0 1,2 1 3 0 1 1 4 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-07-10,18:30,KIA,한화,20250710HTHH0,대전,,대전,한화,2.0,3.0,17000.0,21:52,0 0 0 1 0 0 1 0 0,0 0 0 0 0 0 0 1 2,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,0.0
+2025-07-10,18:30,KT,SSG,20250710KTSK0,문학,,문학,SSG,4.0,2.0,10817.0,21:43,0 0 0 0 2 0 2 0 0,1 1 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,1.0
+2025-07-10,18:30,두산,롯데,20250710OBLT0,사직,,사직,롯데,9.0,0.0,21199.0,21:22,0 0 3 0 0 0 1 0 5,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,0.0
+2025-07-10,18:30,삼성,NC,20250710SSNC0,창원,,창원,NC,5.0,7.0,10106.0,22:04,0 0 3 1 0 0 0 1 0,0 0 2 0 0 1 1 3,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-07-10,18:30,키움,LG,20250710WOLG0,잠실,,잠실,LG,4.0,3.0,16628.0,21:52,3 0 0 0 0 0 0 0 1,1 0 0 0 0 0 2 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-07-17,18:30,롯데,LG,,잠실,그라운드사정,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-17,18:30,키움,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-17,18:30,두산,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-17,18:30,NC,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-17,18:30,한화,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-18,18:30,한화,KT,20250718HHKT0,수원,,수원,KT,5.0,0.0,18700.0,21:19,0 2 1 0 2 0 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,0.0
+2025-07-18,18:30,롯데,LG,20250718LTLG0,잠실,,잠실,LG,1.0,2.0,23750.0,21:12,1 0 0 0 0 0 0 0 0,0 2 0 0 0 0 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-07-18,18:30,키움,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-18,18:30,두산,SSG,,문학,그라운드사정,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-18,18:30,NC,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-19,18:00,한화,KT,20250719HHKT0,수원,,수원,KT,6.0,5.0,18700.0,21:08,2 0 3 0 1 0,3 0 2 0 0,True,False,True,True,False,6.0,-1.0,패,True,False,True,True,False,1.0
+2025-07-19,18:00,롯데,LG,20250719LTLG0,잠실,,잠실,LG,6.0,1.0,23750.0,21:00,0 0 0 3 0 0 0 3 0,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,0.0
+2025-07-19,18:00,두산,SSG,20250719OBSK0,문학,,문학,SSG,5.0,0.0,19877.0,21:09,0 1 0 0 3 0 1 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,2.0
+2025-07-19,18:00,키움,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-19,18:00,NC,KIA,,광주,그라운드사정,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-07-20,18:00,한화,KT,20250720HHKT0,수원,,수원,KT,10.0,0.0,18700.0,21:10,2 0 0 0 0 0 2 1 5,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,2.0
+2025-07-20,18:00,롯데,LG,20250720LTLG0,잠실,,잠실,LG,2.0,3.0,23750.0,20:56,1 0 0 0 0 1 0 0 0,1 0 0 0 1 0 0 1,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-07-20,18:00,NC,KIA,20250720NCHT0,광주,,광주,KIA,2.0,3.0,16985.0,20:59,1 1 0 0 0 0 0 0 0,0 0 2 0 0 0 0 1,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,4.0
+2025-07-20,18:00,두산,SSG,20250720OBSK0,문학,,문학,SSG,2.0,1.0,18102.0,20:43,0 0 0 0 0 1 0 0 1,0 0 0 1 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,3.0
+2025-07-20,18:00,키움,삼성,20250720WOSS0,대구,,대구,삼성,10.0,15.0,24000.0,21:42,1 0 1 5 0 0 0 3 0,1 0 2 0 2 4 4 2,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,4.0
+2025-07-22,18:30,한화,두산,20250722HHOB0,잠실,,잠실,두산,2.0,1.0,23750.0,21:30,0 1 0 0 0 0 0 0 1,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-07-22,18:30,KT,NC,20250722KTNC0,창원,,창원,NC,7.0,0.0,6302.0,20:56,0 1 2 0 4 0 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,1.0
+2025-07-22,18:30,LG,KIA,20250722LGHT0,광주,,광주,KIA,9.0,7.0,12468.0,21:44,0 0 0 1 0 3 0 0 5,0 0 0 0 0 1 0 6 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-07-22,18:30,롯데,키움,20250722LTWO0,고척,,고척,키움,3.0,6.0,15362.0,21:46,0 0 1 0 2 0 0 0 0,1 2 0 0 0 0 3 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,1.0
+2025-07-22,18:30,SSG,삼성,20250722SKSS0,대구,,대구,삼성,5.0,7.0,22896.0,21:55,2 0 0 1 1 0 0 0 1,1 0 0 1 2 3 0 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-07-23,18:30,한화,두산,20250723HHOB0,잠실,,잠실,두산,2.0,13.0,23750.0,21:34,0 0 0 0 0 0 1 0 1,4 0 0 6 2 0 0 1,True,False,True,False,False,9.0,11.0,승,False,True,False,False,False,1.0
+2025-07-23,18:30,KT,NC,20250723KTNC0,창원,,창원,NC,9.0,2.0,6375.0,21:26,2 0 5 1 0 0 1 0 0,0 1 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,2.0
+2025-07-23,18:30,LG,KIA,20250723LGHT0,광주,,광주,KIA,6.0,5.0,12172.0,21:59,0 0 0 1 1 1 1 0 0 2,0 0 0 0 0 0 4 0 0 1,True,False,False,True,False,10.0,-1.0,패,True,False,True,False,False,1.0
+2025-07-23,18:30,롯데,키움,20250723LTWO0,고척,,고척,키움,4.0,1.0,15325.0,21:42,0 0 0 0 3 0 1 0 0,0 0 0 0 0 0 1 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-07-23,18:30,SSG,삼성,20250723SKSS0,대구,,대구,삼성,0.0,9.0,23304.0,21:02,0 0 0 0 0 0 0 0 0,0 2 1 2 1 3 0 0,True,False,True,False,False,9.0,9.0,승,False,True,False,False,False,0.0
+2025-07-24,18:30,한화,두산,20250724HHOB0,잠실,,잠실,두산,4.0,4.0,23750.0,22:38,0 0 0 0 0 0 1 3 0 0 0,0 0 0 0 0 0 4 0 0 0 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-07-24,18:30,KT,NC,20250724KTNC0,창원,,창원,NC,5.0,4.0,5157.0,21:41,4 0 0 0 1 0 0 0 0,1 0 1 0 1 0 1 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,3.0
+2025-07-24,18:30,LG,KIA,20250724LGHT0,광주,,광주,KIA,8.0,0.0,12364.0,21:32,0 0 0 0 0 0 0 8 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,2.0
+2025-07-24,18:30,롯데,키움,20250724LTWO0,고척,,고척,키움,4.0,0.0,15216.0,21:08,1 0 0 0 3 0 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-07-24,18:30,SSG,삼성,20250724SKSS0,대구,,대구,삼성,3.0,1.0,24000.0,21:24,0 0 0 0 0 1 1 0 1,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-07-25,18:30,KIA,롯데,20250725HTLT0,사직,,사직,롯데,4.0,7.0,22669.0,21:33,0 0 0 1 2 0 1 0 0,0 0 0 3 0 2 2 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-07-25,18:30,LG,두산,20250725LGOB0,잠실,,잠실,두산,6.0,5.0,20007.0,22:05,1 2 0 0 0 0 0 0 3,3 0 0 1 0 0 0 0 1,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-07-25,18:30,SSG,한화,20250725SKHH0,대전,,대전,한화,0.0,4.0,17000.0,21:10,0 0 0 0 0 0 0 0 0,1 0 1 2 0 0 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,1.0
+2025-07-25,18:30,삼성,KT,20250725SSKT0,수원,,수원,KT,5.0,8.0,18700.0,21:52,1 0 0 0 0 0 0 3 1,4 0 0 0 2 0 1 1,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-07-25,18:30,키움,NC,20250725WONC0,창원,,창원,NC,7.0,16.0,6171.0,21:57,1 1 0 2 0 2 0 0 1,2 0 1 4 0 0 0 9,True,False,True,True,False,9.0,9.0,승,False,True,False,False,True,4.0
+2025-07-26,18:00,KIA,롯데,20250726HTLT0,사직,,사직,롯데,4.0,9.0,22669.0,21:32,0 2 0 1 0 0 0 1 0,2 0 3 1 0 3 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-07-26,18:00,LG,두산,20250726LGOB0,잠실,,잠실,두산,4.0,3.0,23750.0,21:04,0 1 1 0 0 1 0 1 0,0 1 1 0 0 0 1 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,1.0
+2025-07-26,18:00,SSG,한화,20250726SKHH0,대전,,대전,한화,9.0,3.0,17000.0,21:10,5 0 0 0 0 3 0 1 0,0 0 0 0 0 2 0 0 1,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,0.0
+2025-07-26,18:00,삼성,KT,20250726SSKT0,수원,,수원,KT,11.0,0.0,18700.0,20:31,0 0 0 0 0 0 2 1 8,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-11.0,패,True,False,False,False,False,0.0
+2025-07-26,18:00,키움,NC,20250726WONC0,창원,,창원,NC,6.0,8.0,10690.0,21:00,0 4 0 0 1 1 0 0 0,2 0 0 2 0 0 1 1 2,True,False,True,True,True,9.0,2.0,승,False,True,False,False,True,0.0
+2025-07-27,18:00,KIA,롯데,20250727HTLT0,사직,,사직,롯데,3.0,5.0,22669.0,21:20,0 0 2 0 0 0 0 0 1,0 2 0 0 0 0 0 3,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-07-27,18:00,LG,두산,20250727LGOB0,잠실,,잠실,두산,6.0,9.0,20780.0,21:33,0 0 5 0 0 0 1 0 0,0 0 3 3 0 0 1 2,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,2.0
+2025-07-27,18:00,SSG,한화,20250727SKHH0,대전,,대전,한화,3.0,2.0,17000.0,20:47,0 0 0 1 0 1 0 1 0,0 1 0 0 0 1 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-07-27,18:00,삼성,KT,20250727SSKT0,수원,,수원,KT,3.0,4.0,18700.0,21:00,0 0 0 1 0 0 0 1 1,0 0 0 0 0 0 0 0 4,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,1.0
+2025-07-27,18:00,키움,NC,20250727WONC0,창원,,창원,NC,4.0,12.0,8115.0,20:45,0 0 0 2 2 0 0 0 0,0 0 3 3 0 1 1 4,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,0.0
+2025-07-29,18:30,KT,LG,20250729KTLG0,잠실,,잠실,LG,2.0,8.0,17294.0,21:30,0 2 0 0 0 0 0 0 0,0 0 5 0 1 0 0 2,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,1.0
+2025-07-29,18:30,NC,롯데,20250729NCLT0,사직,,사직,롯데,4.0,6.0,22669.0,22:10,0 0 0 0 0 0 3 1 0,0 0 0 1 0 2 3 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-07-29,18:30,두산,KIA,20250729OBHT0,광주,,광주,KIA,9.0,6.0,14329.0,21:28,0 2 2 1 0 2 2 0 0,0 0 0 0 0 1 3 0 2,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,6.0
+2025-07-29,18:30,삼성,한화,20250729SSHH0,대전,,대전,한화,9.0,2.0,17000.0,21:50,2 0 1 1 0 3 1 0 1,0 0 0 0 0 0 0 0 2,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,2.0
+2025-07-29,18:30,키움,SSG,20250729WOSK0,문학,,문학,SSG,3.0,9.0,10177.0,21:51,2 0 0 0 0 0 1 0 0,0 3 0 2 1 3 0 0,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,0.0
+2025-07-30,18:30,KT,LG,20250730KTLG0,잠실,,잠실,LG,0.0,5.0,17782.0,20:58,0 0 0 0 0 0 0 0 0,0 0 1 0 0 2 2 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-07-30,18:30,NC,롯데,20250730NCLT0,사직,,사직,롯데,9.0,4.0,22669.0,22:32,1 1 0 0 0 4 1 0 2,0 0 0 2 2 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,0.0
+2025-07-30,18:30,두산,KIA,20250730OBHT0,광주,,광주,KIA,2.0,2.0,15391.0,22:53,0 0 0 0 0 1 0 1 0 0 0,0 1 0 0 1 0 0 0 0 0 0,True,False,True,False,False,11.0,0.0,무,False,False,False,False,False,7.0
+2025-07-30,18:30,삼성,한화,20250730SSHH0,대전,,대전,한화,0.0,5.0,17000.0,21:15,0 0 0 0 0 0 0 0 0,0 2 2 0 0 0 0 1,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,3.0
+2025-07-30,18:30,키움,SSG,20250730WOSK0,문학,,문학,SSG,5.0,5.0,10514.0,22:17,0 0 5 0 0 0 0 0 0 0 0,1 0 0 0 4 0 0 0 0 0 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-07-31,18:30,KT,LG,20250731KTLG0,잠실,,잠실,LG,0.0,18.0,17630.0,21:40,0 0 0 0 0 0 0 0 0,0 1 6 2 7 0 0 2,True,False,True,False,False,9.0,18.0,승,False,True,False,False,False,0.0
+2025-07-31,18:30,NC,롯데,20250731NCLT0,사직,,사직,롯데,5.0,11.0,22669.0,21:46,0 0 2 0 2 1 0 0 0,0 5 4 0 0 0 0 2,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,1.0
+2025-07-31,18:30,두산,KIA,20250731OBHT0,광주,,광주,KIA,2.0,3.0,15584.0,21:30,0 1 0 0 0 1 0 0 0,0 0 0 1 0 2 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,7.0
+2025-07-31,18:30,삼성,한화,20250731SSHH0,대전,,대전,한화,1.0,7.0,17000.0,21:21,0 0 0 0 1 0 0 0 0,2 3 0 0 0 1 0 1,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-07-31,18:30,키움,SSG,20250731WOSK0,문학,,문학,SSG,2.0,4.0,10917.0,21:14,0 0 0 1 0 1 0 0 0,1 0 1 0 0 0 0 2,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-08-01,18:30,한화,KIA,20250801HHHT0,광주,,광주,KIA,2.0,3.0,20500.0,21:34,2 0 0 0 0 0 0 0 0,2 0 0 0 0 1 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-08-01,18:30,KT,NC,20250801KTNC0,창원,,창원,NC,3.0,5.0,7590.0,21:22,0 0 0 1 2 0 0 0 0,0 1 0 2 2 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,1.0
+2025-08-01,18:30,LG,삼성,20250801LGSS0,대구,,대구,삼성,4.0,2.0,24000.0,21:29,0 0 2 1 0 0 1 0 0,0 2 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,2.0
+2025-08-01,18:30,롯데,키움,20250801LTWO0,고척,,고척,키움,0.0,2.0,16000.0,21:04,0 0 0 0 0 0 0 0 0,0 0 0 0 0 2 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,7.0
+2025-08-01,18:30,SSG,두산,20250801SKOB0,잠실,,잠실,두산,7.0,2.0,15073.0,21:40,0 1 0 0 2 1 2 1 0,1 0 1 0 0 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,1.0
+2025-08-02,18:00,KT,NC,20250802KTNC0,창원,,창원,NC,6.0,7.0,9940.0,21:53,2 0 0 0 0 0 3 0 1 0 0,0 3 0 1 1 0 0 1 0 0 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,0.0
+2025-08-02,18:00,LG,삼성,20250802LGSS0,대구,,대구,삼성,3.0,2.0,24000.0,20:46,0 0 0 0 1 0 1 0 1,0 0 0 0 0 1 1 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,3.0
+2025-08-02,18:00,롯데,키움,20250802LTWO0,고척,,고척,키움,3.0,2.0,16000.0,21:09,0 0 0 0 0 1 0 0 2,2 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-08-02,18:00,SSG,두산,20250802SKOB0,잠실,,잠실,두산,4.0,5.0,17278.0,21:19,0 4 0 0 0 0 0 0 0,1 0 2 2 0 0 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,2.0
+2025-08-02,18:00,한화,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-03,14:00,롯데,키움,20250803LTWO0,고척,,고척,키움,9.0,3.0,16000.0,16:57,3 3 3 0 0 0 0 0 0,0 0 0 0 2 0 1 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-08-03,18:00,KT,NC,20250803KTNC0,창원,,창원,NC,1.0,1.0,7561.0,21:53,0 0 0 0 0 0 0 1 0 0,0 0 0 0 0 0 1 0 0,True,False,True,False,False,10.0,0.0,무,False,False,False,False,False,0.0
+2025-08-03,18:00,LG,삼성,20250803LGSS0,대구,,대구,삼성,6.0,3.0,24000.0,21:36,0 0 1 0 3 0 2,1 1 0 1 0 0 0,True,False,True,True,False,7.0,-3.0,패,True,False,False,True,False,4.0
+2025-08-03,18:00,SSG,두산,20250803SKOB0,잠실,,잠실,두산,3.0,2.0,14422.0,21:42,0 0 0 0 0 0 0 0 2 1,0 0 1 0 0 1 0 0 0 0,True,False,True,True,False,10.0,-1.0,패,True,False,True,True,False,0.0
+2025-08-03,18:00,한화,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-05,18:30,KIA,롯데,20250805HTLT0,사직,,사직,롯데,2.0,0.0,22669.0,21:24,0 0 0 0 0 0 2 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-08-05,18:30,KT,한화,20250805KTHH0,대전,,대전,한화,5.0,2.0,16783.0,21:29,0 0 0 0 0 0 0 5 0,0 0 0 0 1 0 1 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,1.0
+2025-08-05,18:30,두산,LG,20250805OBLG0,잠실,,잠실,LG,2.0,4.0,20239.0,21:36,0 0 0 2 0 0 0 0 0,0 0 0 1 0 0 3 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-08-05,18:30,삼성,SSG,20250805SSSK0,문학,,문학,SSG,6.0,2.0,13850.0,21:48,0 0 0 4 0 0 0 2 0,0 0 1 1 0 0 0 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,0.0
+2025-08-05,18:30,키움,NC,20250805WONC0,창원,,창원,NC,8.0,5.0,6661.0,21:50,2 2 1 0 0 0 0 3 0,1 1 0 2 0 1 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-08-06,18:30,KIA,롯데,20250806HTLT0,사직,,사직,롯데,1.0,7.0,20944.0,21:41,1 0 0 0 0 0 0 0 0,0 2 3 0 2 0 0 0,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,1.0
+2025-08-06,18:30,KT,한화,20250806KTHH0,대전,,대전,한화,4.0,5.0,13919.0,22:12,0 0 0 0 1 0 0 0 3,2 3 0 0 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,2.0
+2025-08-06,18:30,두산,LG,20250806OBLG0,잠실,,잠실,LG,10.0,8.0,20427.0,21:57,0 0 0 0 5 0 2 3 0,0 0 0 3 0 0 4 0 1,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-08-06,18:30,삼성,SSG,20250806SSSK0,문학,,문학,SSG,4.0,5.0,12003.0,21:20,0 0 0 1 0 1 0 2 0,0 0 0 0 0 4 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-08-06,18:30,키움,NC,20250806WONC0,창원,,창원,NC,9.0,5.0,5776.0,22:23,3 1 1 0 0 0 0 0 0 4,2 0 2 0 0 1 0 0 0 0,True,False,False,True,False,10.0,-4.0,패,True,False,False,False,False,1.0
+2025-08-07,18:30,KIA,롯데,20250807HTLT0,사직,,사직,롯데,6.0,5.0,22104.0,21:46,1 0 1 2 2 0 0 0 0,0 0 0 0 0 5 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-08-07,18:30,KT,한화,20250807KTHH0,대전,,대전,한화,5.0,4.0,17000.0,21:57,0 0 0 0 0 0 1 1 3,0 0 0 2 0 2 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-08-07,18:30,두산,LG,20250807OBLG0,잠실,,잠실,LG,3.0,4.0,21392.0,21:25,0 1 0 0 1 1 0 0 0,0 0 0 3 0 0 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,1.0
+2025-08-07,18:30,삼성,SSG,20250807SSSK0,문학,,문학,SSG,6.0,1.0,15174.0,21:06,0 3 0 3 0 0 0 0 0,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,0.0
+2025-08-07,18:30,키움,NC,20250807WONC0,창원,,창원,NC,13.0,12.0,5893.0,23:13,4 0 0 2 1 2 2 1 0 0 1,0 0 1 1 5 3 0 1 1 0 0,True,False,True,True,False,11.0,-1.0,패,True,False,True,True,False,2.0
+2025-08-08,18:30,한화,LG,20250808HHLG0,잠실,,잠실,LG,1.0,2.0,23750.0,21:44,0 0 0 0 1 0 0 0 0 0,0 0 0 0 0 0 1 0 0 1,True,False,True,True,True,10.0,1.0,승,False,True,False,False,True,0.0
+2025-08-08,18:30,KIA,NC,20250808HTNC0,창원,,창원,NC,4.0,5.0,12141.0,21:22,0 0 0 1 0 2 0 1 0,2 0 0 0 1 2 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,3.0
+2025-08-08,18:30,두산,키움,20250808OBWO0,고척,,고척,키움,9.0,2.0,12841.0,21:23,0 1 3 1 2 0 0 1 1,0 0 0 1 0 0 1 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-08-08,18:30,SSG,롯데,20250808SKLT0,사직,,사직,롯데,1.0,0.0,20091.0,21:28,0 0 1 0 0 0 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,1.0
+2025-08-08,18:30,삼성,KT,20250808SSKT0,수원,,수원,KT,8.0,4.0,18700.0,21:24,0 1 0 4 0 1 0 0 2,0 1 0 0 0 2 0 1 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-08-09,18:00,한화,LG,20250809HHLG0,잠실,,잠실,LG,1.0,8.0,23750.0,21:14,0 0 0 0 1 0 0 0 0,3 3 1 0 1 0 0 0,True,False,True,False,False,9.0,7.0,승,False,True,False,False,False,0.0
+2025-08-09,18:00,두산,키움,20250809OBWO0,고척,,고척,키움,6.0,4.0,16000.0,21:14,0 0 0 0 2 0 1 2 1,1 0 0 0 2 1 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,1.0
+2025-08-09,18:00,삼성,KT,20250809SSKT0,수원,,수원,KT,1.0,3.0,18700.0,20:27,0 1 0 0 0 0 0 0 0,0 3 0 0 0 0 0 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-08-09,18:00,SSG,롯데,,사직,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-09,18:00,KIA,NC,,창원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-10,14:00,두산,키움,20250810OBWO0,고척,,고척,키움,3.0,4.0,15111.0,16:55,0 0 0 0 1 0 2 0 0,0 0 0 1 1 0 0 1 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,2.0
+2025-08-10,18:00,한화,LG,20250810HHLG0,잠실,,잠실,LG,5.0,4.0,23750.0,21:10,0 0 1 0 1 0 2 0 1,0 0 0 0 0 2 0 0 2,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-08-10,18:00,KIA,NC,20250810HTNC0,창원,,창원,NC,12.0,16.0,10773.0,21:46,0 5 0 0 1 2 0 4 0,0 8 1 0 4 1 0 2,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-08-10,18:00,SSG,롯데,20250810SKLT0,사직,,사직,롯데,10.0,1.0,22062.0,20:49,0 0 1 3 0 4 0 2 0,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,2.0
+2025-08-10,18:00,삼성,KT,20250810SSKT0,수원,,수원,KT,2.0,9.0,18700.0,21:17,1 0 0 0 0 0 0 1 0,0 3 2 0 1 1 0 2,True,False,True,True,False,9.0,7.0,승,False,True,False,False,True,0.0
+2025-08-12,18:30,KIA,삼성,20250812HTSS0,대구,,대구,삼성,5.0,1.0,22522.0,21:39,0 4 1 0 0 0 0 0 0,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,2.0
+2025-08-12,18:30,LG,KT,20250812LGKT0,수원,,수원,KT,11.0,2.0,14407.0,21:31,0 0 0 0 3 0 1 3 4,0 0 0 0 0 0 0 2 0,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,0.0
+2025-08-12,18:30,롯데,한화,20250812LTHH0,대전,,대전,한화,0.0,2.0,17000.0,21:27,0 0 0 0 0 0 0 0 0,1 0 1 0 0 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-08-12,18:30,NC,두산,20250812NCOB0,잠실,,잠실,두산,3.0,2.0,11590.0,21:41,3 0 0 0 0 0 0 0 0,1 0 1 0 0 0 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,1.0
+2025-08-12,18:30,키움,SSG,20250812WOSK0,문학,,문학,SSG,1.0,3.0,10091.0,21:20,0 0 0 0 0 0 0 1 0,0 2 0 0 0 0 1 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-08-13,18:30,KIA,삼성,20250813HTSS0,대구,,대구,삼성,9.0,1.0,24000.0,21:45,1 0 0 0 0 0 0 4 4,0 0 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,3.0
+2025-08-13,18:30,롯데,한화,20250813LTHH0,대전,,대전,한화,0.0,6.0,17000.0,21:35,0 0 0 0 0 0 0 0 0,0 5 0 0 0 1 0 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-08-13,18:30,NC,두산,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-13,18:30,키움,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-13,18:30,LG,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-14,18:30,KIA,삼성,20250814HTSS0,대구,,대구,삼성,10.0,4.0,24000.0,21:34,0 0 1 0 1 4 1 1 2,0 0 2 0 0 1 1 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,4.0
+2025-08-14,18:30,롯데,한화,20250814LTHH0,대전,,대전,한화,4.0,5.0,17000.0,22:32,0 0 0 0 0 2 0 1 1 0 0,0 1 0 0 1 0 0 1 1 0 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,0.0
+2025-08-14,18:30,NC,두산,20250814NCOB0,잠실,,잠실,두산,5.0,6.0,10938.0,21:29,3 0 1 0 0 1 0 0 0,0 2 0 0 1 1 0 2,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,2.0
+2025-08-14,18:30,키움,SSG,20250814WOSK0,문학,,문학,SSG,2.0,0.0,9461.0,21:10,0 0 0 0 2 0 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-08-14,18:30,LG,KT,,수원,그라운드사정,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-08-15,18:00,한화,NC,20250815HHNC0,창원,,창원,NC,9.0,2.0,17983.0,21:40,0 0 1 0 5 0 0 0 3,2 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-7.0,패,True,False,False,True,False,1.0
+2025-08-15,18:00,KIA,두산,20250815HTOB0,잠실,,잠실,두산,5.0,6.0,23750.0,22:05,1 0 0 3 0 0 1 0 0 0 0,1 0 0 3 0 0 0 0 1 0 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,0.0
+2025-08-15,18:00,KT,키움,20250815KTWO0,고척,,고척,키움,3.0,7.0,11585.0,21:01,0 0 0 1 1 0 0 0 1,1 0 0 0 1 0 0 5,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-08-15,18:00,LG,SSG,20250815LGSK0,문학,,문학,SSG,5.0,3.0,23000.0,21:18,0 0 0 0 0 2 0 3 0,0 0 2 0 0 0 1 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,1.0
+2025-08-15,18:00,삼성,롯데,20250815SSLT0,사직,,사직,롯데,10.0,4.0,22669.0,21:24,3 2 0 1 0 2 1 1 0,0 0 0 0 0 3 1 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,6.0
+2025-08-16,18:00,한화,NC,20250816HHNC0,창원,,창원,NC,6.0,9.0,17983.0,21:22,0 2 0 0 2 0 0 2 0,4 0 0 0 1 1 0 3,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,2.0
+2025-08-16,18:00,KIA,두산,20250816HTOB0,잠실,,잠실,두산,3.0,4.0,23750.0,20:48,0 0 0 0 0 0 1 0 2,1 0 0 1 0 0 0 0 2,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,0.0
+2025-08-16,18:00,KT,키움,20250816KTWO0,고척,,고척,키움,3.0,4.0,10163.0,20:39,0 0 0 2 0 0 0 0 1,0 1 3 0 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,0.0
+2025-08-16,18:00,LG,SSG,20250816LGSK0,문학,,문학,SSG,7.0,10.0,23000.0,21:30,2 1 0 0 0 4 0 0 0,1 0 0 0 6 1 0 2,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,2.0
+2025-08-16,18:00,삼성,롯데,20250816SSLT0,사직,,사직,롯데,4.0,1.0,22669.0,21:09,0 1 2 0 0 0 0 0 1,0 0 0 0 1 0 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,7.0
+2025-08-17,14:00,KT,키움,20250817KTWO0,고척,,고척,키움,5.0,3.0,8838.0,17:18,1 1 0 0 0 0 1 0 0 2,0 0 0 1 2 0 0 0 0 0,True,False,True,True,False,10.0,-2.0,패,True,False,False,True,False,0.0
+2025-08-17,18:00,한화,NC,20250817HHNC0,창원,,창원,NC,4.0,9.0,12179.0,21:11,0 0 1 0 0 2 1 0 0,2 5 0 0 2 0 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-08-17,18:00,KIA,두산,20250817HTOB0,잠실,,잠실,두산,2.0,4.0,23750.0,20:59,1 0 0 0 0 0 0 0 1,0 0 0 0 0 0 0 4,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-08-17,18:00,LG,SSG,20250817LGSK0,문학,,문학,SSG,6.0,1.0,23000.0,20:53,0 2 0 2 0 1 0 1 0,0 0 0 0 0 0 1 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,0.0
+2025-08-17,18:00,삼성,롯데,20250817SSLT0,사직,,사직,롯데,8.0,8.0,22669.0,22:18,1 0 0 2 0 0 0 4 1 0 0,0 0 0 0 0 1 6 0 1 0 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,8.0
+2025-08-19,18:30,롯데,LG,20250819LTLG0,잠실,,잠실,LG,2.0,5.0,23750.0,21:38,0 0 0 0 0 0 0 0 2,0 0 0 1 2 0 0 2,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-08-19,18:30,두산,한화,20250819OBHH0,대전,,대전,한화,6.0,5.0,16580.0,21:32,2 0 0 0 0 0 3 0 1,0 1 2 0 1 0 0 1 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,2.0
+2025-08-19,18:30,SSG,KT,20250819SKKT0,수원,,수원,KT,4.0,5.0,8853.0,21:30,0 0 0 0 0 0 1 3 0,0 2 0 2 0 0 0 0 1,True,False,True,False,True,9.0,1.0,승,False,True,False,False,False,0.0
+2025-08-19,18:30,삼성,NC,20250819SSNC0,창원,,창원,NC,6.0,2.0,8343.0,21:23,1 0 0 0 1 4 0 0 0,0 0 2 0 0 0 0 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,0.0
+2025-08-19,18:30,키움,KIA,20250819WOHT0,광주,,광주,KIA,9.0,12.0,11023.0,22:01,2 1 0 0 1 2 1 0 2,0 0 4 7 0 1 0 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,3.0
+2025-08-20,18:30,롯데,LG,20250820LTLG0,잠실,,잠실,LG,3.0,5.0,23750.0,21:47,0 0 3 0 0 0 0 0 0,0 2 0 0 0 1 1 1,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-08-20,18:30,두산,한화,20250820OBHH0,대전,,대전,한화,13.0,9.0,16054.0,21:59,0 2 2 0 0 5 0 4 0,1 0 0 0 0 3 3 0 2,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,3.0
+2025-08-20,18:30,SSG,KT,20250820SKKT0,수원,,수원,KT,5.0,3.0,9062.0,21:22,2 0 0 0 3 0 0 0 0,0 0 2 0 0 1 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-08-20,18:30,삼성,NC,20250820SSNC0,창원,,창원,NC,4.0,3.0,9430.0,21:46,0 0 1 0 0 2 1 0 0,0 0 0 0 1 0 0 2 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,1.0
+2025-08-20,18:30,키움,KIA,20250820WOHT0,광주,,광주,KIA,6.0,1.0,10503.0,20:59,0 0 4 0 0 0 0 2 0,0 0 1 0 0 0 0 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,0.0
+2025-08-21,18:30,롯데,LG,20250821LTLG0,잠실,,잠실,LG,6.0,6.0,23750.0,22:41,2 0 2 1 1 0 0 0 0 0 0,0 0 0 0 0 4 2 0 0 0 0,True,False,False,True,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-08-21,18:30,두산,한화,20250821OBHH0,대전,,대전,한화,6.0,3.0,16369.0,21:22,0 1 0 1 0 0 4 0 0,0 1 0 0 1 0 0 0 1,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,4.0
+2025-08-21,18:30,SSG,KT,20250821SKKT0,수원,,수원,KT,7.0,1.0,9912.0,21:44,0 0 0 2 0 0 0 3 2,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-08-21,18:30,삼성,NC,20250821SSNC0,창원,,창원,NC,5.0,7.0,9832.0,21:39,0 0 1 0 2 0 1 1 0,1 0 1 1 0 0 2 2,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,2.0
+2025-08-21,18:30,키움,KIA,20250821WOHT0,광주,,광주,KIA,11.0,10.0,10061.0,22:08,0 5 5 1 0 0 0 0 0,2 0 3 0 0 0 3 2 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-08-22,18:30,KT,두산,20250822KTOB0,잠실,,잠실,두산,13.0,8.0,16397.0,22:02,2 0 1 0 4 0 0 6 0,0 5 0 0 2 1 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,0.0
+2025-08-22,18:30,LG,KIA,20250822LGHT0,광주,,광주,KIA,14.0,2.0,14633.0,21:58,0 1 0 6 5 0 2 0 0,0 0 1 0 0 0 1 0 0,True,False,False,True,False,9.0,-12.0,패,True,False,False,False,False,2.0
+2025-08-22,18:30,롯데,NC,20250822LTNC0,창원,,창원,NC,6.0,7.0,17983.0,21:50,3 0 0 2 0 0 0 0 1,0 0 3 0 0 3 1 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-08-22,18:30,SSG,한화,20250822SKHH0,대전,,대전,한화,1.0,0.0,16446.0,21:56,0 0 0 0 0 0 0 0 0 0 1,0 0 0 0 0 0 0 0 0 0 0,True,False,False,True,False,11.0,-1.0,패,True,False,True,False,False,5.0
+2025-08-22,18:30,키움,삼성,20250822WOSS0,대구,,대구,삼성,2.0,8.0,24000.0,21:21,0 1 0 0 1 0 0 0 0,0 3 0 5 0 0 0 0,True,False,True,True,False,9.0,6.0,승,False,True,False,False,True,1.0
+2025-08-23,18:00,KT,두산,20250823KTOB0,잠실,,잠실,두산,6.0,2.0,21834.0,21:02,1 0 0 0 0 3 0 2 0,1 0 0 0 1 0 0 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,1.0
+2025-08-23,18:00,LG,KIA,20250823LGHT0,광주,,광주,KIA,6.0,2.0,20500.0,21:18,2 1 0 0 3 0 0 0 0,0 0 0 0 1 1 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,3.0
+2025-08-23,18:00,롯데,NC,20250823LTNC0,창원,,창원,NC,1.0,4.0,17983.0,21:39,0 0 0 1 0 0 0 0 0,0 0 0 0 4 0 0 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-08-23,18:00,SSG,한화,20250823SKHH0,대전,,대전,한화,0.0,5.0,17000.0,20:32,0 0 0 0 0 0 0 0 0,0 0 1 0 0 0 1 3,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,6.0
+2025-08-23,18:00,키움,삼성,20250823WOSS0,대구,,대구,삼성,8.0,12.0,24000.0,21:25,0 3 1 1 0 3 0 0 0,0 0 1 3 4 3 0 1,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-08-24,18:00,KT,두산,20250824KTOB0,잠실,,잠실,두산,3.0,2.0,17905.0,20:47,0 0 0 0 0 0 0 3 0,1 0 0 0 0 0 0 1 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,2.0
+2025-08-24,18:00,LG,KIA,20250824LGHT0,광주,,광주,KIA,2.0,1.0,15128.0,21:39,0 0 0 0 0 2 0 0 0,0 0 1 0 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,4.0
+2025-08-24,18:00,롯데,NC,20250824LTNC0,창원,,창원,NC,17.0,5.0,17983.0,21:26,3 1 2 8 2 1 0 0 0,0 1 1 0 0 2 0 0 1,True,False,False,True,False,9.0,-12.0,패,True,False,False,False,False,0.0
+2025-08-24,18:00,SSG,한화,20250824SKHH0,대전,,대전,한화,2.0,5.0,17000.0,20:54,0 0 2 0 0 0 0 0 0,0 0 0 0 4 1 0 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,0.0
+2025-08-24,18:00,키움,삼성,20250824WOSS0,대구,,대구,삼성,4.0,7.0,24000.0,20:43,0 0 3 0 0 1 0 0 0,4 0 2 1 0 0 0 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-08-26,18:30,한화,키움,20250826HHWO0,고척,,고척,키움,3.0,1.0,16000.0,21:22,0 0 0 1 0 0 0 0 2,1 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,3.0
+2025-08-26,18:30,KIA,SSG,20250826HTSK0,문학,,문학,SSG,5.0,9.0,17488.0,22:03,1 0 1 0 3 0 0 0 0,0 0 0 5 1 1 1 1,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,2.0
+2025-08-26,18:30,KT,롯데,20250826KTLT0,사직,,사직,롯데,3.0,4.0,16116.0,21:11,0 2 0 0 0 0 0 0 1,1 1 0 1 1 0 0 0,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-08-26,18:30,LG,NC,20250826LGNC0,창원,,창원,NC,7.0,9.0,6496.0,22:07,0 2 0 3 0 2 0 0 0,0 0 0 4 0 5 0 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-08-26,18:30,삼성,두산,20250826SSOB0,잠실,,잠실,두산,6.0,2.0,20491.0,21:51,0 0 1 0 0 2 3 0 0,0 0 0 0 0 0 0 2 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,3.0
+2025-08-27,18:30,한화,키움,20250827HHWO0,고척,,고척,키움,3.0,1.0,16000.0,21:14,0 0 1 0 1 0 0 1 0,1 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,4.0
+2025-08-27,18:30,KIA,SSG,20250827HTSK0,문학,,문학,SSG,4.0,2.0,17688.0,22:16,0 0 0 0 0 0 0 0 0 0 4,0 0 0 0 0 0 0 0 0 0 2,True,False,False,True,False,11.0,-2.0,패,True,False,False,False,False,0.0
+2025-08-27,18:30,KT,롯데,20250827KTLT0,사직,,사직,롯데,7.0,2.0,16826.0,21:45,0 1 0 0 3 0 3 0 0,0 0 0 1 0 0 1 0 0,True,False,False,True,False,9.0,-5.0,패,True,False,False,False,False,0.0
+2025-08-27,18:30,LG,NC,20250827LGNC0,창원,,창원,NC,10.0,1.0,8337.0,21:34,2 1 1 2 0 1 0 0 3,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,0.0
+2025-08-27,18:30,삼성,두산,20250827SSOB0,잠실,,잠실,두산,14.0,1.0,21198.0,22:01,1 0 3 7 1 1 1 0 0,0 0 0 1 0 0 0 0 0,True,False,False,True,False,9.0,-13.0,패,True,False,False,False,False,4.0
+2025-08-28,18:30,한화,키움,20250828HHWO0,고척,,고척,키움,9.0,3.0,16000.0,21:49,3 0 3 2 0 0 0 1 0,1 0 1 0 1 0 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,5.0
+2025-08-28,18:30,KIA,SSG,20250828HTSK0,문학,,문학,SSG,10.0,6.0,17833.0,22:19,1 5 0 0 1 0 0 1 2,2 0 3 0 0 0 0 1 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,1.0
+2025-08-28,18:30,KT,롯데,20250828KTLT0,사직,,사직,롯데,2.0,3.0,17273.0,22:25,0 0 0 0 0 0 0 1 0 1 0,0 0 0 0 0 1 0 0 0 1 1,True,False,True,True,True,11.0,1.0,승,False,True,False,False,True,1.0
+2025-08-28,18:30,LG,NC,20250828LGNC0,창원,,창원,NC,4.0,3.0,9528.0,21:34,0 0 0 1 0 0 2 1 0,0 0 2 1 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,1.0
+2025-08-28,18:30,삼성,두산,20250828SSOB0,잠실,,잠실,두산,6.0,7.0,23126.0,22:10,0 0 1 1 3 0 1 0 0 0,3 2 1 0 0 0 0 0 0 1,True,False,True,False,True,10.0,1.0,승,False,True,False,False,False,5.0
+2025-08-29,18:30,KIA,KT,20250829HTKT0,수원,,수원,KT,10.0,1.0,18700.0,21:22,0 0 0 0 0 7 1 2 0,0 0 0 0 1 0 0 0 0,True,False,True,True,False,9.0,-9.0,패,True,False,False,True,False,1.0
+2025-08-29,18:30,NC,SSG,20250829NCSK0,문학,,문학,SSG,0.0,8.0,11509.0,21:15,0 0 0 0 0 0 0 0 0,0 2 2 0 3 1 0 0,True,False,True,False,False,9.0,8.0,승,False,True,False,False,False,2.0
+2025-08-29,18:30,두산,롯데,20250829OBLT0,사직,,사직,롯데,7.0,1.0,19473.0,21:51,3 1 0 0 1 0 0 0 2,0 0 0 0 0 0 1 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,0.0
+2025-08-29,18:30,삼성,한화,20250829SSHH0,대전,,대전,한화,5.0,3.0,17000.0,21:53,2 1 2 0 0 0 0 0 0,1 2 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,0.0
+2025-08-29,18:30,키움,LG,20250829WOLG0,잠실,,잠실,LG,3.0,2.0,22231.0,21:29,0 0 0 2 1 0 0 0 0,1 0 0 0 0 1 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-08-30,18:00,KIA,KT,20250830HTKT0,수원,,수원,KT,2.0,8.0,18700.0,21:22,0 0 0 0 0 0 0 0 2,0 0 0 1 5 1 0 1,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,2.0
+2025-08-30,18:00,NC,SSG,20250830NCSK0,문학,,문학,SSG,12.0,2.0,20449.0,20:55,0 4 1 0 4 0 0 1 2,0 0 0 1 0 0 0 1 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,0.0
+2025-08-30,18:00,두산,롯데,20250830OBLT0,사직,,사직,롯데,8.0,8.0,22669.0,22:15,2 3 0 0 0 2 1 0 0 0 0,3 0 0 2 1 2 0 0 0 0 0,True,False,True,True,False,11.0,0.0,무,False,False,False,False,False,1.0
+2025-08-30,18:00,삼성,한화,20250830SSHH0,대전,,대전,한화,4.0,0.0,17000.0,20:52,0 0 1 0 0 1 0 2 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-08-30,18:00,키움,LG,20250830WOLG0,잠실,,잠실,LG,5.0,6.0,23750.0,21:15,0 0 0 0 0 0 1 3 1,2 0 2 2 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-08-31,18:00,KIA,KT,20250831HTKT0,수원,,수원,KT,6.0,7.0,18700.0,21:46,1 0 1 1 0 0 0 3 0,3 1 0 0 0 0 0 0 3,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,0.0
+2025-08-31,18:00,NC,SSG,20250831NCSK0,문학,,문학,SSG,8.0,10.0,13129.0,21:43,0 0 0 1 7 0 0 0 0,0 3 1 0 3 3 0 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-08-31,18:00,두산,롯데,20250831OBLT0,사직,,사직,롯데,1.0,5.0,20350.0,21:18,0 0 0 0 0 0 0 0 1,0 0 1 0 2 0 0 2,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,1.0
+2025-08-31,18:00,삼성,한화,20250831SSHH0,대전,,대전,한화,5.0,3.0,17000.0,20:59,1 1 2 0 0 1 0 0 0,2 0 0 0 1 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,2.0
+2025-08-31,18:00,키움,LG,20250831WOLG0,잠실,,잠실,LG,6.0,5.0,22503.0,21:01,1 0 0 3 0 0 1 0 1,0 1 0 0 0 0 1 3 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-09-02,18:30,KIA,한화,20250902HTHH0,대전,,대전,한화,3.0,21.0,16730.0,21:50,0 0 1 0 0 1 0 0 1,0 0 0 0 7 6 1 7,True,False,True,True,False,9.0,18.0,승,False,True,False,False,True,3.0
+2025-09-02,18:30,롯데,LG,20250902LTLG0,잠실,,잠실,LG,2.0,3.0,23750.0,21:24,0 0 0 0 0 0 0 0 2,0 0 2 0 0 0 0 1,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-09-02,18:30,NC,KT,20250902NCKT0,수원,,수원,KT,9.0,4.0,6710.0,21:45,0 1 0 2 2 1 1 2 0,4 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-5.0,패,True,False,False,True,False,0.0
+2025-09-02,18:30,키움,SSG,20250902WOSK0,문학,,문학,SSG,1.0,6.0,11112.0,21:20,1 0 0 0 0 0 0 0 0,1 0 0 1 0 2 0 2,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,0.0
+2025-09-03,18:30,롯데,KT,20250903LTKT0,수원,,수원,KT,8.0,9.0,14910.0,22:27,0 2 0 0 0 0 6 0 0,3 0 0 0 1 3 1 0 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,1.0
+2025-09-03,18:30,NC,한화,20250903NCHH0,대전,,대전,한화,5.0,6.0,17000.0,22:52,0 3 0 0 0 0 2 0 0 0,0 1 1 2 0 1 0 0 0 1,True,False,True,True,True,10.0,1.0,승,False,True,False,False,True,0.0
+2025-09-03,18:30,SSG,KIA,20250903SKHT0,광주,,광주,KIA,2.0,1.0,14468.0,21:53,0 1 1 0 0 0 0 0 0,1 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,3.0
+2025-09-03,18:30,키움,삼성,20250903WOSS0,대구,,대구,삼성,4.0,3.0,22446.0,21:23,0 1 0 0 2 0 0 0 1,0 0 0 0 0 0 0 3 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-09-04,18:30,LG,KT,20250904LGKT0,수원,,수원,KT,10.0,8.0,12424.0,21:59,0 0 0 1 0 2 2 5 0,0 0 0 0 3 3 2 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-09-04,18:30,두산,NC,20250904OBNC0,창원,,창원,NC,12.0,3.0,5335.0,21:57,0 0 2 0 0 1 2 6 1,0 0 0 3 0 0 0 0 0,True,False,True,True,False,9.0,-9.0,패,True,False,False,True,False,1.0
+2025-09-04,18:30,키움,삼성,,대구,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-04,18:30,SSG,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-05,18:30,롯데,SSG,20250905LTSK0,문학,,문학,SSG,5.0,7.0,21529.0,21:46,0 0 0 1 1 3 0 0 0,0 2 1 2 2 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,0.0
+2025-09-05,18:30,두산,NC,20250905OBNC0,창원,,창원,NC,9.0,3.0,6590.0,22:30,0 2 0 1 0 0 0 0 0 6,0 0 0 0 0 0 2 1 0 0,True,False,False,True,False,10.0,-6.0,패,True,False,False,False,False,2.0
+2025-09-05,18:30,키움,삼성,20250905WOSS0,대구,,대구,삼성,3.0,8.0,24000.0,21:29,1 0 2 0 0 0 0 0 0,3 1 1 0 0 1 0 2,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,1.0
+2025-09-05,18:30,KT,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-06,17:00,한화,삼성,20250906HHSS0,대구,,대구,삼성,7.0,4.0,24000.0,20:21,0 4 0 0 0 0 1 2 0,0 1 0 0 0 0 3 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-09-06,17:00,KIA,NC,20250906HTNC0,창원,,창원,NC,8.0,4.0,15040.0,20:36,0 1 0 2 1 3 1 0 0,1 2 0 0 0 0 0 1 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,3.0
+2025-09-06,17:00,LG,두산,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-06,17:00,롯데,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-07,17:00,한화,삼성,20250907HHSS0,대구,,대구,삼성,3.0,4.0,24000.0,20:01,0 0 0 0 1 0 2 0 0,2 0 0 0 0 2 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-09-07,17:00,KIA,NC,20250907HTNC0,창원,,창원,NC,1.0,2.0,11095.0,21:19,0 0 0 0 0 0 0 0 1,0 1 1 0 0 0 0 0,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,4.0
+2025-09-07,17:00,SSG,LG,20250907SKLG0,잠실,,잠실,LG,7.0,3.0,23750.0,20:05,3 0 2 0 0 0 0 2 0,0 0 0 3 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,0.0
+2025-09-09,18:30,한화,롯데,20250909HHLT0,사직,,사직,롯데,9.0,1.0,18109.0,21:53,2 0 2 1 0 4 0 0 0,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-8.0,패,True,False,False,False,False,3.0
+2025-09-09,18:30,LG,키움,20250909LGWO0,고척,,고척,키움,2.0,11.0,14773.0,21:22,2 0 0 0 0 0 0 0 0,0 1 0 4 0 6 0 0,True,False,True,True,False,9.0,9.0,승,False,True,False,False,True,1.0
+2025-09-09,18:30,두산,KT,20250909OBKT0,수원,,수원,KT,1.0,8.0,12252.0,20:58,1 0 0 0 0 0 0 0 0,0 0 2 0 0 0 6 0,True,False,True,True,False,9.0,7.0,승,False,True,False,False,True,1.0
+2025-09-09,18:30,삼성,KIA,,광주,그라운드사정,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-09,18:30,SSG,NC,,창원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-10,18:30,한화,롯데,20250910HHLT0,사직,,사직,롯데,13.0,0.0,22011.0,21:24,2 0 4 2 0 1 0 2 2,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-13.0,패,True,False,False,False,False,4.0
+2025-09-10,18:30,LG,두산,20250910LGOB0,잠실,,잠실,두산,8.0,4.0,17856.0,21:27,0 0 0 1 6 0 0 0 1,0 2 1 0 0 0 0 0 1,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,1.0
+2025-09-10,18:30,SSG,NC,20250910SKNC0,창원,,창원,NC,4.0,5.0,4514.0,21:41,0 0 0 0 2 2 0 0 0,2 0 0 0 1 0 0 2,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,0.0
+2025-09-10,18:30,삼성,KIA,20250910SSHT0,광주,,광주,KIA,0.0,4.0,9793.0,22:06,0 0 0 0 0 0 0 0 0,0 0 0 0 0 1 0 3,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,1.0
+2025-09-11,18:30,KT,LG,20250911KTLG0,잠실,,잠실,LG,6.0,4.0,20722.0,21:45,0 0 0 0 0 0 4 2 0,0 1 2 1 0 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,0.0
+2025-09-11,18:30,롯데,KIA,20250911LTHT0,광주,,광주,KIA,4.0,3.0,9614.0,21:55,1 0 2 0 0 1 0 0 0,0 0 0 3 0 0 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-09-11,18:30,NC,키움,20250911NCWO0,고척,,고척,키움,1.0,4.0,7035.0,21:29,0 0 0 0 1 0 0 0 0,1 0 1 0 1 0 0 1,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-09-11,18:30,SSG,삼성,20250911SKSS0,대구,,대구,삼성,8.0,4.0,24000.0,21:37,0 1 0 0 0 2 0 2 3,0 0 1 2 1 0 0 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,1.0
+2025-09-12,18:30,두산,KIA,20250912OBHT0,광주,,광주,KIA,4.0,5.0,9617.0,21:40,2 1 0 1 0 0 0 0 0,0 0 2 0 0 0 1 0 2,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,1.0
+2025-09-12,18:30,NC,LG,,잠실,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-12,18:30,키움,한화,,대전,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-13,17:00,KIA,LG,20250913HTLG0,잠실,,잠실,LG,6.0,3.0,23750.0,20:06,0 1 0 0 1 1 0 1 2,0 0 2 0 0 0 0 0 1,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,1.0
+2025-09-13,17:00,KT,삼성,20250913KTSS0,대구,,대구,삼성,5.0,3.0,24000.0,19:56,0 0 0 2 0 0 1 0 2,0 0 0 0 3 0 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,2.0
+2025-09-13,17:00,두산,NC,20250913OBNC0,창원,,창원,NC,4.0,6.0,12658.0,20:19,0 0 2 0 0 0 2 0 0,0 3 0 0 0 0 3 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-09-13,17:00,SSG,롯데,20250913SKLT0,사직,,사직,롯데,11.0,12.0,22669.0,20:58,5 0 0 0 2 0 1 3 0,1 3 1 0 4 2 0 0 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,0.0
+2025-09-13,17:00,키움,한화,20250913WOHH0,대전,,대전,한화,5.0,10.0,17000.0,20:22,0 0 0 0 0 0 5 0 0,0 0 0 1 6 2 1 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-09-14,17:00,KIA,LG,20250914HTLG0,잠실,,잠실,LG,0.0,14.0,23750.0,20:15,0 0 0 0 0 0 0 0 0,2 0 3 0 1 0 0 8,True,False,True,False,False,9.0,14.0,승,False,True,False,False,False,2.0
+2025-09-14,17:00,KT,삼성,20250914KTSS0,대구,,대구,삼성,2.0,6.0,24000.0,19:33,0 1 1 0 0 0 0 0 0,0 0 3 0 0 3 0 0,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,3.0
+2025-09-14,17:00,두산,NC,20250914OBNC0,창원,,창원,NC,0.0,6.0,11711.0,19:33,0 0 0 0 0 0 0 0 0,2 1 1 1 1 0 0 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-09-14,17:00,키움,한화,20250914WOHH0,대전,,대전,한화,13.0,10.0,17000.0,21:02,1 0 2 6 1 0 0 0 3,0 2 1 4 0 1 0 0 2,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,0.0
+2025-09-15,18:30,키움,한화,20250915WOHH0,대전,,대전,한화,6.0,7.0,17000.0,22:05,0 0 2 0 2 0 2 0 0,0 2 0 4 0 0 0 1,True,False,True,False,False,9.0,1.0,승,False,True,False,False,False,1.0
+2025-09-16,18:30,한화,KIA,20250916HHHT0,광주,,광주,KIA,11.0,1.0,9197.0,21:44,0 1 0 0 3 4 3 0 0,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,1.0
+2025-09-16,18:30,LG,KT,20250916LGKT0,수원,,수원,KT,10.0,6.0,11481.0,23:42,1 1 0 1 0 3 0 0 4,0 1 0 0 0 0 0 4 1,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-09-16,18:30,롯데,삼성,20250916LTSS0,대구,,대구,삼성,5.0,7.0,24000.0,22:13,1 0 0 0 0 2 1 0 1,0 0 0 2 0 4 1 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-09-16,18:30,SSG,NC,20250916SKNC0,창원,,창원,NC,7.0,3.0,5145.0,21:15,0 0 0 4 2 0 0 1 0,2 0 0 0 0 0 0 0 1,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,0.0
+2025-09-16,18:30,키움,두산,20250916WOOB0,잠실,,잠실,두산,4.0,1.0,12716.0,21:26,0 0 0 2 1 0 0 0 1,1 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-3.0,패,True,False,False,True,False,5.0
+2025-09-17,15:00,SSG,NC,,창원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-17,18:30,한화,KIA,20250917HHHT0,광주,,광주,KIA,6.0,2.0,6782.0,21:33,1 0 4 0 0 0 1 0 0,1 0 1 0 0 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,2.0
+2025-09-17,18:30,SSG,NC,20250917SKNC0,창원,,창원,NC,0.0,4.0,5083.0,21:17,0 0 0 0 0 0 0 0 0,0 0 0 2 0 0 0 2,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,1.0
+2025-09-17,18:30,키움,두산,20250917WOOB0,잠실,,잠실,두산,4.0,2.0,10037.0,21:32,0 0 0 1 0 2 0 1 0,0 0 0 0 0 1 0 0 1,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,6.0
+2025-09-17,18:30,롯데,삼성,,대구,그라운드사정,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-17,18:30,LG,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-18,15:00,LG,KT,20250918LGKT1,수원,,수원,KT,6.0,2.0,7016.0,17:45,0 0 0 2 0 1 2 0 1,0 0 0 1 1 0 0 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,2.0
+2025-09-18,18:30,한화,KIA,20250918HHHT0,광주,,광주,KIA,4.0,3.0,10841.0,21:48,0 0 0 1 0 0 0 3 0,0 0 0 1 0 1 0 0 1,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,3.0
+2025-09-18,18:30,LG,KT,20250918LGKT2,수원,,수원,KT,14.0,1.0,14875.0,21:22,0 4 0 3 0 1 3 3 0,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-13.0,패,True,False,False,False,False,3.0
+2025-09-18,18:30,삼성,NC,20250918SSNC0,창원,,창원,NC,9.0,5.0,12039.0,22:02,0 0 0 3 1 0 0 3 2,0 4 0 0 0 0 1 0 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,0.0
+2025-09-18,18:30,키움,두산,20250918WOOB0,잠실,,잠실,두산,2.0,3.0,13498.0,21:23,1 0 0 1 0 0 0 0 0,1 0 0 0 0 0 0 1 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,7.0
+2025-09-19,18:30,롯데,NC,20250919LTNC0,창원,,창원,NC,18.0,2.0,17983.0,22:20,0 0 3 1 2 4 2 5 1,0 0 0 0 0 1 0 1 0,True,False,False,True,False,9.0,-16.0,패,True,False,False,False,False,1.0
+2025-09-19,18:30,두산,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-19,18:30,한화,KT,,수원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-20,17:00,한화,KT,20250920HHKT0,수원,,수원,KT,2.0,4.0,18700.0,19:42,0 0 2 0 0 0 0 0 0,3 0 0 0 1 0 0 0,True,False,True,False,False,9.0,2.0,승,False,True,False,False,False,4.0
+2025-09-20,17:00,NC,KIA,20250920NCHT0,광주,,광주,KIA,4.0,5.0,17739.0,20:35,1 0 2 0 0 1 0 0 0,0 2 0 1 0 0 0 0 2,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,4.0
+2025-09-20,17:00,두산,SSG,20250920OBSK0,문학,,문학,SSG,2.0,15.0,23000.0,20:00,0 1 0 1 0 0 0 0 0,1 0 4 2 3 2 0 3,True,False,True,False,False,9.0,13.0,승,False,True,False,False,False,1.0
+2025-09-20,17:00,삼성,LG,20250920SSLG0,잠실,,잠실,LG,14.0,4.0,23750.0,20:33,4 1 1 0 0 0 2 4 2,0 0 2 1 0 1 0 0 0,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,0.0
+2025-09-20,17:00,키움,롯데,20250920WOLT0,사직,,사직,롯데,15.0,5.0,22669.0,20:50,2 0 0 7 2 3 0 1 0,2 0 0 0 0 0 2 0 1,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,0.0
+2025-09-21,14:00,NC,KIA,20250921NCHT0,광주,,광주,KIA,7.0,6.0,13805.0,18:05,0 0 0 0 1 0 3 2 1,0 1 0 0 2 0 0 1 2,True,False,True,True,False,9.0,-1.0,패,True,False,True,True,False,0.0
+2025-09-21,14:00,두산,SSG,20250921OBSK0,문학,,문학,SSG,3.0,7.0,23000.0,16:54,1 0 0 1 0 1 0 0 0,0 2 1 3 0 0 1 0,True,False,True,True,False,9.0,4.0,승,False,True,False,False,True,0.0
+2025-09-21,14:00,삼성,KT,20250921SSKT0,수원,,수원,KT,3.0,6.0,18700.0,16:55,0 0 0 0 0 1 0 2 0,2 0 0 0 2 1 1 0,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,0.0
+2025-09-22,18:30,두산,SSG,20250922OBSK0,문학,,문학,SSG,9.0,2.0,13067.0,22:01,0 1 0 0 3 5 0 0 0,0 0 0 0 0 0 0 2 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-09-23,18:30,KIA,SSG,20250923HTSK0,문학,,문학,SSG,0.0,5.0,19974.0,21:16,0 0 0 0 0 0 0 0 0,0 0 0 0 2 3 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,1.0
+2025-09-23,18:30,NC,롯데,20250923NCLT0,울산,,울산,롯데,4.0,2.0,9690.0,21:44,0 0 1 0 0 0 1 2 0,0 0 0 1 0 1 0 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,1.0
+2025-09-23,18:30,두산,삼성,20250923OBSS0,대구,,대구,삼성,5.0,7.0,23950.0,21:49,0 0 3 1 0 0 0 0 1,0 0 2 2 0 1 2 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,1.0
+2025-09-23,18:30,키움,KT,20250923WOKT0,수원,,수원,KT,0.0,7.0,12632.0,21:06,0 0 0 0 0 0 0 0 0,2 0 0 0 3 0 2 0,True,False,True,False,False,9.0,7.0,승,False,True,False,False,False,0.0
+2025-09-24,18:30,KIA,키움,20250924HTWO0,고척,,고척,키움,2.0,0.0,16000.0,21:14,0 1 0 1 0 0 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-2.0,패,True,False,False,False,False,1.0
+2025-09-24,18:30,LG,NC,20250924LGNC0,창원,,창원,NC,5.0,10.0,10764.0,22:42,0 0 2 0 2 1 0 0 0,0 1 0 2 0 6 0 1,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,0.0
+2025-09-24,18:30,롯데,삼성,20250924LTSS0,대구,,대구,삼성,4.0,9.0,23940.0,21:29,0 0 0 0 0 2 0 0 2,1 0 4 4 0 0 0 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-09-24,18:30,한화,SSG,,문학,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-25,18:30,한화,두산,20250925HHOB0,잠실,,잠실,두산,0.0,7.0,23750.0,21:06,0 0 0 0 0 0 0 0 0,1 2 0 0 4 0 0 0,True,False,True,False,False,9.0,7.0,승,False,True,False,False,False,1.0
+2025-09-25,18:30,KT,SSG,20250925KTSK0,문학,,문학,SSG,10.0,1.0,15279.0,21:19,0 0 6 0 3 1 0 0 0,0 0 0 0 0 0 1 0 0,True,False,False,True,False,9.0,-9.0,패,True,False,False,False,False,0.0
+2025-09-25,18:30,LG,롯데,20250925LGLT0,울산,,울산,롯데,11.0,1.0,9315.0,21:29,0 0 0 0 6 2 0 2 1,0 0 0 0 0 0 0 0 1,True,False,False,True,False,9.0,-10.0,패,True,False,False,False,False,3.0
+2025-09-25,18:30,키움,삼성,20250925WOSS0,대구,,대구,삼성,3.0,12.0,23089.0,21:36,0 2 0 0 0 1 0 0 0,1 0 1 0 5 1 0 4,True,False,True,True,False,9.0,9.0,승,False,True,False,False,True,0.0
+2025-09-26,18:30,KT,SSG,20250926KTSK0,문학,,문학,SSG,2.0,5.0,19087.0,21:45,0 0 0 0 0 0 0 0 2,0 0 1 0 2 1 0 1,True,False,True,False,False,9.0,3.0,승,False,True,False,False,False,1.0
+2025-09-26,18:30,LG,한화,20250926LGHH0,대전,,대전,한화,1.0,4.0,17000.0,21:20,0 0 0 0 0 1 0 0 0,0 0 0 0 0 0 4 0,True,False,True,True,False,9.0,3.0,승,False,True,False,False,True,2.0
+2025-09-26,18:30,NC,두산,20250926NCOB0,잠실,,잠실,두산,3.0,0.0,18418.0,21:25,0 2 0 0 0 1 0 0 0,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-3.0,패,True,False,False,False,False,0.0
+2025-09-26,18:30,삼성,롯데,20250926SSLT0,사직,,사직,롯데,9.0,10.0,22669.0,22:43,0 2 0 0 0 0 3 1 3,0 0 2 0 0 1 5 2,True,False,True,True,False,9.0,1.0,승,False,True,False,False,True,4.0
+2025-09-27,17:00,LG,한화,20250927LGHH0,대전,,대전,한화,9.0,2.0,17000.0,20:08,6 0 0 0 0 1 0 2 0,0 0 0 0 0 2 0 0 0,True,False,False,True,False,9.0,-7.0,패,True,False,False,False,False,0.0
+2025-09-27,17:00,NC,KIA,20250927NCHT0,광주,,광주,KIA,2.0,1.0,14945.0,19:51,0 0 1 1 0 0 0 0 0,0 0 0 0 0 1 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,0.0
+2025-09-27,17:00,SSG,두산,20250927SKOB0,잠실,,잠실,두산,6.0,2.0,23750.0,20:08,0 0 0 2 1 0 1 0 2,0 0 0 1 0 0 1 0 0,True,False,False,True,False,9.0,-4.0,패,True,False,False,False,False,1.0
+2025-09-28,14:00,롯데,두산,20250928LTOB0,잠실,,잠실,두산,2.0,7.0,23750.0,17:33,0 0 0 0 1 0 1 0 0,1 0 0 0 1 2 0 3,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,2.0
+2025-09-28,14:00,삼성,키움,20250928SSWO0,고척,,고척,키움,4.0,2.0,16000.0,17:31,0 0 0 0 2 0 1 0 1,0 1 0 0 0 0 1 0 0,True,False,True,True,False,9.0,-2.0,패,True,False,False,True,False,3.0
+2025-09-28,14:00,NC,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-28,14:00,LG,한화,,대전,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-09-29,18:30,LG,한화,20250929LGHH0,대전,,대전,한화,3.0,7.0,17000.0,21:28,0 0 0 0 1 0 2 0 0,0 2 1 0 0 4 0 0,True,False,True,False,False,9.0,4.0,승,False,True,False,False,False,1.0
+2025-09-29,18:30,롯데,SSG,20250929LTSK0,문학,,문학,SSG,2.0,4.0,22184.0,21:23,1 0 0 0 0 0 0 1 0,3 0 0 0 1 0 0 0,True,False,True,True,False,9.0,2.0,승,False,True,False,False,True,0.0
+2025-09-29,18:30,NC,KIA,20250929NCHT0,광주,,광주,KIA,13.0,4.0,3634.0,21:34,1 0 1 1 3 0 4 2 1,0 0 3 0 0 0 0 0 1,True,False,True,True,False,9.0,-9.0,패,True,False,False,True,False,1.0
+2025-09-30,18:30,KIA,삼성,20250930HTSS0,대구,,대구,삼성,0.0,5.0,23933.0,20:59,0 0 0 0 0 0 0 0 0,3 0 0 0 1 0 0 1,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,0.0
+2025-09-30,18:30,KT,NC,20250930KTNC0,창원,,창원,NC,4.0,9.0,14235.0,21:22,0 0 1 2 0 0 0 0 1,1 1 0 1 5 1 0 0,True,False,True,True,False,9.0,5.0,승,False,True,False,False,True,0.0
+2025-09-30,18:30,롯데,한화,20250930LTHH0,대전,,대전,한화,0.0,1.0,17000.0,21:18,0 0 0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0 0 1,True,False,True,False,True,10.0,1.0,승,False,True,False,False,False,0.0
+2025-09-30,18:30,두산,LG,20250930OBLG0,잠실,,잠실,LG,6.0,0.0,23750.0,21:16,0 0 0 2 0 0 1 0 3,0 0 0 0 0 0 0 0 0,True,False,False,True,False,9.0,-6.0,패,True,False,False,False,False,1.0
+2025-09-30,18:30,SSG,키움,20250930SKWO0,고척,,고척,키움,4.0,3.0,16000.0,21:13,2 0 0 2 0 0 0 0 0,1 0 0 1 1 0 0 0 0,True,False,False,True,False,9.0,-1.0,패,True,False,True,False,False,4.0
+2025-10-01,18:30,한화,SSG,20251001HHSK0,문학,,문학,SSG,5.0,6.0,23000.0,22:56,0 0 1 0 0 0 4 0 0,1 0 0 0 0 1 0 0 4,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,0.0
+2025-10-01,18:30,KT,KIA,20251001KTHT0,광주,,광주,KIA,9.0,3.0,6777.0,21:35,0 0 5 0 0 0 2 2 0,3 0 0 0 0 0 0 0 0,True,False,True,True,False,9.0,-6.0,패,True,False,False,True,False,3.0
+2025-10-01,18:30,NC,LG,20251001NCLG0,잠실,,잠실,LG,7.0,3.0,23750.0,22:00,0 0 1 2 1 0 0 3 0,1 0 0 0 0 0 0 2 0,True,False,True,True,False,9.0,-4.0,패,True,False,False,True,False,2.0
+2025-10-02,18:30,SSG,KIA,20251002SKHT0,광주,,광주,KIA,2.0,7.0,8043.0,21:00,0 0 0 0 0 0 0 2 0,0 2 1 0 2 0 2 0,True,False,True,False,False,9.0,5.0,승,False,True,False,False,False,4.0
+2025-10-03,17:00,한화,KT,20251003HHKT0,수원,,수원,KT,6.0,6.0,18700.0,20:38,6 0 0 0 0 0 0 0 0 0 0,0 0 0 0 2 0 0 0 4 0 0,True,False,False,True,False,11.0,0.0,무,False,False,False,False,False,0.0
+2025-10-03,17:00,삼성,KIA,,광주,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-10-03,17:00,SSG,NC,,창원,우천취소,,,,,,,,,False,True,,,,,,,False,False,False,False,False,
+2025-10-04,17:00,SSG,NC,20251004SKNC0,창원,,창원,NC,1.0,7.0,17983.0,19:36,0 0 0 0 0 1 0 0 0,1 3 2 0 1 0 0 0,True,False,True,False,False,9.0,6.0,승,False,True,False,False,False,0.0
+2025-10-04,17:00,삼성,KIA,20251004SSHT0,광주,,광주,KIA,8.0,9.0,17513.0,20:22,5 0 3 0 0 0 0 0 0,2 1 0 0 4 0 1 0 1,True,False,True,True,True,9.0,1.0,승,False,True,False,False,True,0.0
